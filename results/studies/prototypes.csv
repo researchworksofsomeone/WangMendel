@@ -1,0 +1,1785 @@
+dataset,lag,fold,prototypes,rmse
+MackeyGlass,20,t842-901,k-means seed 0,3.57031075e-05
+MackeyGlass,20,t842-901,k-means seed 1,3.23937834e-05
+MackeyGlass,20,t842-901,k-means seed 2,3.19878811e-05
+MackeyGlass,20,t842-901,k-means seed 3,3.17348465e-05
+MackeyGlass,20,t842-901,k-means seed 4,3.08831049e-05
+MackeyGlass,20,t842-901,k-means seed 5,3.07659876e-05
+MackeyGlass,20,t842-901,k-means seed 6,3.25984066e-05
+MackeyGlass,20,t842-901,k-means seed 7,3.34012287e-05
+MackeyGlass,20,t842-901,k-means seed 8,3.23536902e-05
+MackeyGlass,20,t842-901,k-means seed 9,3.14450924e-05
+MackeyGlass,20,t842-901,Gaussian mixture,3.02106921e-05
+MackeyGlass,20,t842-901,random windows,3.45783676e-05
+elnino_monthly,20,t603-645,k-means seed 0,0.495519815
+elnino_monthly,20,t603-645,k-means seed 1,0.490203572
+elnino_monthly,20,t603-645,k-means seed 2,0.490030986
+elnino_monthly,20,t603-645,k-means seed 3,0.491575561
+elnino_monthly,20,t603-645,k-means seed 4,0.494239728
+elnino_monthly,20,t603-645,k-means seed 5,0.485666276
+elnino_monthly,20,t603-645,k-means seed 6,0.490657056
+elnino_monthly,20,t603-645,k-means seed 7,0.491033181
+elnino_monthly,20,t603-645,k-means seed 8,0.490330542
+elnino_monthly,20,t603-645,k-means seed 9,0.491236393
+elnino_monthly,20,t603-645,Gaussian mixture,0.492666837
+elnino_monthly,20,t603-645,random windows,0.493286249
+elnino_monthly,20,t560-602,k-means seed 0,0.554960519
+elnino_monthly,20,t560-602,k-means seed 1,0.566018435
+elnino_monthly,20,t560-602,k-means seed 2,0.564612353
+elnino_monthly,20,t560-602,k-means seed 3,0.569184751
+elnino_monthly,20,t560-602,k-means seed 4,0.568286187
+elnino_monthly,20,t560-602,k-means seed 5,0.56921067
+elnino_monthly,20,t560-602,k-means seed 6,0.56245574
+elnino_monthly,20,t560-602,k-means seed 7,0.564768489
+elnino_monthly,20,t560-602,k-means seed 8,0.557214443
+elnino_monthly,20,t560-602,k-means seed 9,0.568912107
+elnino_monthly,20,t560-602,Gaussian mixture,0.566287314
+elnino_monthly,20,t560-602,random windows,0.554347607
+elnino_monthly,20,t689-731,k-means seed 0,0.52789742
+elnino_monthly,20,t689-731,k-means seed 1,0.541477581
+elnino_monthly,20,t689-731,k-means seed 2,0.528716287
+elnino_monthly,20,t689-731,k-means seed 3,0.525373012
+elnino_monthly,20,t689-731,k-means seed 4,0.520464536
+elnino_monthly,20,t689-731,k-means seed 5,0.526895211
+elnino_monthly,20,t689-731,k-means seed 6,0.508962127
+elnino_monthly,20,t689-731,k-means seed 7,0.520214118
+elnino_monthly,20,t689-731,k-means seed 8,0.523873078
+elnino_monthly,20,t689-731,k-means seed 9,0.505138844
+elnino_monthly,20,t689-731,Gaussian mixture,0.519591727
+elnino_monthly,20,t689-731,random windows,0.52632146
+MackeyGlass,20,t962-1021,k-means seed 0,2.87617017e-05
+MackeyGlass,20,t962-1021,k-means seed 1,2.78110448e-05
+MackeyGlass,20,t962-1021,k-means seed 2,2.73588085e-05
+MackeyGlass,20,t962-1021,k-means seed 3,3.04310719e-05
+MackeyGlass,20,t962-1021,k-means seed 4,2.98662799e-05
+MackeyGlass,20,t962-1021,k-means seed 5,2.87977768e-05
+MackeyGlass,20,t962-1021,k-means seed 6,2.99900347e-05
+MackeyGlass,20,t962-1021,k-means seed 7,2.72696256e-05
+MackeyGlass,20,t962-1021,k-means seed 8,2.83629766e-05
+MackeyGlass,20,t962-1021,k-means seed 9,2.78364929e-05
+MackeyGlass,20,t962-1021,Gaussian mixture,2.69461267e-05
+MackeyGlass,20,t962-1021,random windows,2.82979946e-05
+etth2,20,t3700-3759,k-means seed 0,0.464878314
+etth2,20,t3700-3759,k-means seed 1,0.467527075
+etth2,20,t3700-3759,k-means seed 2,0.464262249
+etth2,20,t3700-3759,k-means seed 3,0.472995234
+etth2,20,t3700-3759,k-means seed 4,0.478869303
+etth2,20,t3700-3759,k-means seed 5,0.446682288
+etth2,20,t3700-3759,k-means seed 6,0.453612974
+etth2,20,t3700-3759,k-means seed 7,0.461877888
+etth2,20,t3700-3759,k-means seed 8,0.460816643
+etth2,20,t3700-3759,k-means seed 9,0.474733957
+etth2,20,t3700-3759,Gaussian mixture,0.483832859
+etth2,20,t3700-3759,random windows,0.470471655
+etth1,20,t3940-3999,k-means seed 0,0.452300742
+etth1,20,t3940-3999,k-means seed 1,0.453777021
+etth1,20,t3940-3999,k-means seed 2,0.452987791
+etth1,20,t3940-3999,k-means seed 3,0.453905717
+etth1,20,t3940-3999,k-means seed 4,0.453330527
+etth1,20,t3940-3999,k-means seed 5,0.449380075
+etth1,20,t3940-3999,k-means seed 6,0.455223859
+etth1,20,t3940-3999,k-means seed 7,0.454604183
+etth1,20,t3940-3999,k-means seed 8,0.454743419
+etth1,20,t3940-3999,k-means seed 9,0.450988745
+etth1,20,t3940-3999,Gaussian mixture,0.45195777
+etth1,20,t3940-3999,random windows,0.453507072
+etth2,20,t3760-3819,k-means seed 0,0.632513178
+etth2,20,t3760-3819,k-means seed 1,0.639086735
+etth2,20,t3760-3819,k-means seed 2,0.629792014
+etth2,20,t3760-3819,k-means seed 3,0.621009979
+etth2,20,t3760-3819,k-means seed 4,0.626071914
+etth2,20,t3760-3819,k-means seed 5,0.626469509
+etth2,20,t3760-3819,k-means seed 6,0.63598386
+etth2,20,t3760-3819,k-means seed 7,0.627915603
+etth2,20,t3760-3819,k-means seed 8,0.629367728
+etth2,20,t3760-3819,k-means seed 9,0.61231048
+etth2,20,t3760-3819,Gaussian mixture,0.635156822
+etth2,20,t3760-3819,random windows,0.630601244
+etth2,20,t3940-3999,k-means seed 0,0.685104712
+etth2,20,t3940-3999,k-means seed 1,0.686788714
+etth2,20,t3940-3999,k-means seed 2,0.711124328
+etth2,20,t3940-3999,k-means seed 3,0.678080241
+etth2,20,t3940-3999,k-means seed 4,0.686737438
+etth2,20,t3940-3999,k-means seed 5,0.689982522
+etth2,20,t3940-3999,k-means seed 6,0.686529888
+etth2,20,t3940-3999,k-means seed 7,0.691566818
+etth2,20,t3940-3999,k-means seed 8,0.68477238
+etth2,20,t3940-3999,k-means seed 9,0.682634053
+etth2,20,t3940-3999,Gaussian mixture,0.687020749
+etth2,20,t3940-3999,random windows,0.683253315
+heldout_ercot,20,t3700-3759,k-means seed 0,126.590714
+heldout_ercot,20,t3700-3759,k-means seed 1,126.024606
+heldout_ercot,20,t3700-3759,k-means seed 2,126.011376
+heldout_ercot,20,t3700-3759,k-means seed 3,127.169803
+heldout_ercot,20,t3700-3759,k-means seed 4,127.613335
+heldout_ercot,20,t3700-3759,k-means seed 5,127.567426
+heldout_ercot,20,t3700-3759,k-means seed 6,123.506011
+heldout_ercot,20,t3700-3759,k-means seed 7,125.996196
+heldout_ercot,20,t3700-3759,k-means seed 8,126.093173
+heldout_ercot,20,t3700-3759,k-means seed 9,125.225459
+heldout_ercot,20,t3700-3759,Gaussian mixture,124.321548
+heldout_ercot,20,t3700-3759,random windows,127.406611
+heldout_ercot,20,t3760-3819,k-means seed 0,168.935123
+heldout_ercot,20,t3760-3819,k-means seed 1,169.081363
+heldout_ercot,20,t3760-3819,k-means seed 2,167.499779
+heldout_ercot,20,t3760-3819,k-means seed 3,166.840645
+heldout_ercot,20,t3760-3819,k-means seed 4,169.279406
+heldout_ercot,20,t3760-3819,k-means seed 5,169.994869
+heldout_ercot,20,t3760-3819,k-means seed 6,168.554441
+heldout_ercot,20,t3760-3819,k-means seed 7,169.267527
+heldout_ercot,20,t3760-3819,k-means seed 8,169.307419
+heldout_ercot,20,t3760-3819,k-means seed 9,169.527387
+heldout_ercot,20,t3760-3819,Gaussian mixture,170.29953
+heldout_ercot,20,t3760-3819,random windows,167.488635
+etth2,20,t3820-3879,k-means seed 0,0.913674834
+etth2,20,t3820-3879,k-means seed 1,0.884979532
+etth2,20,t3820-3879,k-means seed 2,0.885951035
+etth2,20,t3820-3879,k-means seed 3,0.895892353
+etth2,20,t3820-3879,k-means seed 4,0.892417774
+etth2,20,t3820-3879,k-means seed 5,0.906871445
+etth2,20,t3820-3879,k-means seed 6,0.892474927
+etth2,20,t3820-3879,k-means seed 7,0.894349997
+etth2,20,t3820-3879,k-means seed 8,0.908945225
+etth2,20,t3820-3879,k-means seed 9,0.898152004
+etth2,20,t3820-3879,Gaussian mixture,0.895421517
+etth2,20,t3820-3879,random windows,0.873746406
+heldout_lorenz96,20,t3700-3759,k-means seed 0,0.0627258904
+heldout_lorenz96,20,t3700-3759,k-means seed 1,0.0631535976
+heldout_lorenz96,20,t3700-3759,k-means seed 2,0.062705317
+heldout_lorenz96,20,t3700-3759,k-means seed 3,0.0628613513
+heldout_lorenz96,20,t3700-3759,k-means seed 4,0.0617613074
+heldout_lorenz96,20,t3700-3759,k-means seed 5,0.0629734407
+heldout_lorenz96,20,t3700-3759,k-means seed 6,0.0618566972
+heldout_lorenz96,20,t3700-3759,k-means seed 7,0.061352949
+heldout_lorenz96,20,t3700-3759,k-means seed 8,0.0632942951
+heldout_lorenz96,20,t3700-3759,k-means seed 9,0.0619734303
+heldout_lorenz96,20,t3700-3759,Gaussian mixture,0.0624008226
+heldout_lorenz96,20,t3700-3759,random windows,0.0618270016
+heldout_ercot,20,t3940-3999,k-means seed 0,146.862482
+heldout_ercot,20,t3940-3999,k-means seed 1,146.222481
+heldout_ercot,20,t3940-3999,k-means seed 2,146.282276
+heldout_ercot,20,t3940-3999,k-means seed 3,147.312342
+heldout_ercot,20,t3940-3999,k-means seed 4,146.963536
+heldout_ercot,20,t3940-3999,k-means seed 5,148.938925
+heldout_ercot,20,t3940-3999,k-means seed 6,146.072357
+heldout_ercot,20,t3940-3999,k-means seed 7,144.486989
+heldout_ercot,20,t3940-3999,k-means seed 8,147.083391
+heldout_ercot,20,t3940-3999,k-means seed 9,147.039632
+heldout_ercot,20,t3940-3999,Gaussian mixture,147.71611
+heldout_ercot,20,t3940-3999,random windows,142.855039
+heldout_ercot,20,t3880-3939,k-means seed 0,170.98642
+heldout_ercot,20,t3880-3939,k-means seed 1,170.873139
+heldout_ercot,20,t3880-3939,k-means seed 2,169.068546
+heldout_ercot,20,t3880-3939,k-means seed 3,170.19464
+heldout_ercot,20,t3880-3939,k-means seed 4,167.02693
+heldout_ercot,20,t3880-3939,k-means seed 5,169.618632
+heldout_ercot,20,t3880-3939,k-means seed 6,173.034799
+heldout_ercot,20,t3880-3939,k-means seed 7,170.819871
+heldout_ercot,20,t3880-3939,k-means seed 8,171.165735
+heldout_ercot,20,t3880-3939,k-means seed 9,171.429653
+heldout_ercot,20,t3880-3939,Gaussian mixture,174.206039
+heldout_ercot,20,t3880-3939,random windows,173.346807
+heldout_ercot,20,t3820-3879,k-means seed 0,147.792416
+heldout_ercot,20,t3820-3879,k-means seed 1,146.689767
+heldout_ercot,20,t3820-3879,k-means seed 2,142.361789
+heldout_ercot,20,t3820-3879,k-means seed 3,149.978883
+heldout_ercot,20,t3820-3879,k-means seed 4,144.243358
+heldout_ercot,20,t3820-3879,k-means seed 5,146.777585
+heldout_ercot,20,t3820-3879,k-means seed 6,150.851682
+heldout_ercot,20,t3820-3879,k-means seed 7,144.57133
+heldout_ercot,20,t3820-3879,k-means seed 8,147.349711
+heldout_ercot,20,t3820-3879,k-means seed 9,146.649638
+heldout_ercot,20,t3820-3879,Gaussian mixture,147.536312
+heldout_ercot,20,t3820-3879,random windows,144.542587
+lorenz_noisy,20,t2700-2759,k-means seed 0,0.099388016
+lorenz_noisy,20,t2700-2759,k-means seed 1,0.100675655
+lorenz_noisy,20,t2700-2759,k-means seed 2,0.100684159
+lorenz_noisy,20,t2700-2759,k-means seed 3,0.100232597
+lorenz_noisy,20,t2700-2759,k-means seed 4,0.0994498278
+lorenz_noisy,20,t2700-2759,k-means seed 5,0.101256748
+lorenz_noisy,20,t2700-2759,k-means seed 6,0.0987160462
+lorenz_noisy,20,t2700-2759,k-means seed 7,0.0997827316
+lorenz_noisy,20,t2700-2759,k-means seed 8,0.10003667
+lorenz_noisy,20,t2700-2759,k-means seed 9,0.0997035053
+lorenz_noisy,20,t2700-2759,Gaussian mixture,0.0983976326
+lorenz_noisy,20,t2700-2759,random windows,0.100073572
+lorenz_noisy,20,t2820-2879,k-means seed 0,0.116762524
+lorenz_noisy,20,t2820-2879,k-means seed 1,0.118422771
+lorenz_noisy,20,t2820-2879,k-means seed 2,0.117334316
+lorenz_noisy,20,t2820-2879,k-means seed 3,0.117087699
+lorenz_noisy,20,t2820-2879,k-means seed 4,0.117727314
+lorenz_noisy,20,t2820-2879,k-means seed 5,0.11701819
+lorenz_noisy,20,t2820-2879,k-means seed 6,0.116427592
+lorenz_noisy,20,t2820-2879,k-means seed 7,0.115741062
+lorenz_noisy,20,t2820-2879,k-means seed 8,0.116279121
+lorenz_noisy,20,t2820-2879,k-means seed 9,0.116882049
+lorenz_noisy,20,t2820-2879,Gaussian mixture,0.115996058
+lorenz_noisy,20,t2820-2879,random windows,0.11706125
+melbourne_temp,20,t3590-3649,k-means seed 0,2.25660203
+melbourne_temp,20,t3590-3649,k-means seed 1,2.27468923
+melbourne_temp,20,t3590-3649,k-means seed 2,2.25202573
+melbourne_temp,20,t3590-3649,k-means seed 3,2.26038895
+melbourne_temp,20,t3590-3649,k-means seed 4,2.24639096
+melbourne_temp,20,t3590-3649,k-means seed 5,2.26449278
+melbourne_temp,20,t3590-3649,k-means seed 6,2.26387495
+melbourne_temp,20,t3590-3649,k-means seed 7,2.26094169
+melbourne_temp,20,t3590-3649,k-means seed 8,2.26071339
+melbourne_temp,20,t3590-3649,k-means seed 9,2.25362919
+melbourne_temp,20,t3590-3649,Gaussian mixture,2.24466519
+melbourne_temp,20,t3590-3649,random windows,2.26930497
+rossler,20,t2760-2819,k-means seed 0,0.000366896584
+rossler,20,t2760-2819,k-means seed 1,0.000375966739
+rossler,20,t2760-2819,k-means seed 2,0.000370390681
+rossler,20,t2760-2819,k-means seed 3,0.000377131715
+rossler,20,t2760-2819,k-means seed 4,0.000375896798
+rossler,20,t2760-2819,k-means seed 5,0.000370342484
+rossler,20,t2760-2819,k-means seed 6,0.00037689753
+rossler,20,t2760-2819,k-means seed 7,0.000374352017
+rossler,20,t2760-2819,k-means seed 8,0.000380003014
+rossler,20,t2760-2819,k-means seed 9,0.000377416318
+rossler,20,t2760-2819,Gaussian mixture,0.000376503702
+rossler,20,t2760-2819,random windows,0.00036471227
+rossler,20,t2940-2999,k-means seed 0,0.00012164051
+rossler,20,t2940-2999,k-means seed 1,0.000118924392
+rossler,20,t2940-2999,k-means seed 2,0.00012416151
+rossler,20,t2940-2999,k-means seed 3,0.000121940889
+rossler,20,t2940-2999,k-means seed 4,0.000122726828
+rossler,20,t2940-2999,k-means seed 5,0.000118406382
+rossler,20,t2940-2999,k-means seed 6,0.00012042436
+rossler,20,t2940-2999,k-means seed 7,0.000122060479
+rossler,20,t2940-2999,k-means seed 8,0.000124736673
+rossler,20,t2940-2999,k-means seed 9,0.000118889257
+rossler,20,t2940-2999,Gaussian mixture,0.000121077142
+rossler,20,t2940-2999,random windows,0.000121810646
+x_chua,20,t3880-3939,k-means seed 0,0.00112269073
+x_chua,20,t3880-3939,k-means seed 1,0.00103834368
+x_chua,20,t3880-3939,k-means seed 2,0.00108065886
+x_chua,20,t3880-3939,k-means seed 3,0.00106097041
+x_chua,20,t3880-3939,k-means seed 4,0.00107174311
+x_chua,20,t3880-3939,k-means seed 5,0.00110558232
+x_chua,20,t3880-3939,k-means seed 6,0.00108449417
+x_chua,20,t3880-3939,k-means seed 7,0.00107937843
+x_chua,20,t3880-3939,k-means seed 8,0.00107894256
+x_chua,20,t3880-3939,k-means seed 9,0.00108472018
+x_chua,20,t3880-3939,Gaussian mixture,0.00102911197
+x_chua,20,t3880-3939,random windows,0.000950127988
+x_chua,20,t3700-3759,k-means seed 0,0.00132348088
+x_chua,20,t3700-3759,k-means seed 1,0.00134505509
+x_chua,20,t3700-3759,k-means seed 2,0.0013570606
+x_chua,20,t3700-3759,k-means seed 3,0.00137799299
+x_chua,20,t3700-3759,k-means seed 4,0.0013947401
+x_chua,20,t3700-3759,k-means seed 5,0.00136695695
+x_chua,20,t3700-3759,k-means seed 6,0.00145921419
+x_chua,20,t3700-3759,k-means seed 7,0.00132264612
+x_chua,20,t3700-3759,k-means seed 8,0.00129849079
+x_chua,20,t3700-3759,k-means seed 9,0.00136600667
+x_chua,20,t3700-3759,Gaussian mixture,0.0013781343
+x_chua,20,t3700-3759,random windows,0.00137539904
+x_chua,20,t3820-3879,k-means seed 0,0.00130352175
+x_chua,20,t3820-3879,k-means seed 1,0.00129265247
+x_chua,20,t3820-3879,k-means seed 2,0.00131096567
+x_chua,20,t3820-3879,k-means seed 3,0.00136660795
+x_chua,20,t3820-3879,k-means seed 4,0.00133612298
+x_chua,20,t3820-3879,k-means seed 5,0.00132734206
+x_chua,20,t3820-3879,k-means seed 6,0.00133202257
+x_chua,20,t3820-3879,k-means seed 7,0.00127770879
+x_chua,20,t3820-3879,k-means seed 8,0.00134542856
+x_chua,20,t3820-3879,k-means seed 9,0.00132751624
+x_chua,20,t3820-3879,Gaussian mixture,0.00136745135
+x_chua,20,t3820-3879,random windows,0.0011647682
+x_duffing,20,t3700-3759,k-means seed 0,0.000120954749
+x_duffing,20,t3700-3759,k-means seed 1,0.000122605713
+x_duffing,20,t3700-3759,k-means seed 2,0.000120660217
+x_duffing,20,t3700-3759,k-means seed 3,0.000118494766
+x_duffing,20,t3700-3759,k-means seed 4,0.000122927705
+x_duffing,20,t3700-3759,k-means seed 5,0.000122005408
+x_duffing,20,t3700-3759,k-means seed 6,0.00012196709
+x_duffing,20,t3700-3759,k-means seed 7,0.000121609131
+x_duffing,20,t3700-3759,k-means seed 8,0.000117470989
+x_duffing,20,t3700-3759,k-means seed 9,0.000121617282
+x_duffing,20,t3700-3759,Gaussian mixture,0.000118473462
+x_duffing,20,t3700-3759,random windows,0.000120182256
+x_duffing,20,t3760-3819,k-means seed 0,8.95318845e-05
+x_duffing,20,t3760-3819,k-means seed 1,8.81526764e-05
+x_duffing,20,t3760-3819,k-means seed 2,8.42561368e-05
+x_duffing,20,t3760-3819,k-means seed 3,8.8767372e-05
+x_duffing,20,t3760-3819,k-means seed 4,8.35871697e-05
+x_duffing,20,t3760-3819,k-means seed 5,8.59932957e-05
+x_duffing,20,t3760-3819,k-means seed 6,8.29726095e-05
+x_duffing,20,t3760-3819,k-means seed 7,8.48080997e-05
+x_duffing,20,t3760-3819,k-means seed 8,8.77713172e-05
+x_duffing,20,t3760-3819,k-means seed 9,8.51036109e-05
+x_duffing,20,t3760-3819,Gaussian mixture,9.54440582e-05
+x_duffing,20,t3760-3819,random windows,8.60418545e-05
+x_duffing,20,t3880-3939,k-means seed 0,2.8686328e-05
+x_duffing,20,t3880-3939,k-means seed 1,2.40064568e-05
+x_duffing,20,t3880-3939,k-means seed 2,2.66644583e-05
+x_duffing,20,t3880-3939,k-means seed 3,3.00836611e-05
+x_duffing,20,t3880-3939,k-means seed 4,2.4459055e-05
+x_duffing,20,t3880-3939,k-means seed 5,2.18238737e-05
+x_duffing,20,t3880-3939,k-means seed 6,3.02503833e-05
+x_duffing,20,t3880-3939,k-means seed 7,2.45658152e-05
+x_duffing,20,t3880-3939,k-means seed 8,2.6100189e-05
+x_duffing,20,t3880-3939,k-means seed 9,3.1057071e-05
+x_duffing,20,t3880-3939,Gaussian mixture,2.59148958e-05
+x_duffing,20,t3880-3939,random windows,2.77657508e-05
+x_henon,20,t3700-3759,k-means seed 0,0.000676761675
+x_henon,20,t3700-3759,k-means seed 1,0.00069682309
+x_henon,20,t3700-3759,k-means seed 2,0.000671245426
+x_henon,20,t3700-3759,k-means seed 3,0.00070309246
+x_henon,20,t3700-3759,k-means seed 4,0.000587204628
+x_henon,20,t3700-3759,k-means seed 5,0.000687054457
+x_henon,20,t3700-3759,k-means seed 6,0.000652332651
+x_henon,20,t3700-3759,k-means seed 7,0.000710248623
+x_henon,20,t3700-3759,k-means seed 8,0.000597537689
+x_henon,20,t3700-3759,k-means seed 9,0.000664878833
+x_henon,20,t3700-3759,Gaussian mixture,0.00060558738
+x_henon,20,t3700-3759,random windows,0.000689424053
+x_duffing,20,t3940-3999,k-means seed 0,3.28116864e-05
+x_duffing,20,t3940-3999,k-means seed 1,3.323602e-05
+x_duffing,20,t3940-3999,k-means seed 2,3.58269378e-05
+x_duffing,20,t3940-3999,k-means seed 3,3.69347933e-05
+x_duffing,20,t3940-3999,k-means seed 4,3.82876119e-05
+x_duffing,20,t3940-3999,k-means seed 5,3.6445791e-05
+x_duffing,20,t3940-3999,k-means seed 6,3.55434784e-05
+x_duffing,20,t3940-3999,k-means seed 7,3.30766617e-05
+x_duffing,20,t3940-3999,k-means seed 8,3.65792424e-05
+x_duffing,20,t3940-3999,k-means seed 9,3.58838993e-05
+x_duffing,20,t3940-3999,Gaussian mixture,3.82161523e-05
+x_duffing,20,t3940-3999,random windows,3.17635645e-05
+x_henon,20,t3760-3819,k-means seed 0,0.000711818333
+x_henon,20,t3760-3819,k-means seed 1,0.000721016746
+x_henon,20,t3760-3819,k-means seed 2,0.000679726401
+x_henon,20,t3760-3819,k-means seed 3,0.000700190938
+x_henon,20,t3760-3819,k-means seed 4,0.000713367907
+x_henon,20,t3760-3819,k-means seed 5,0.000665047261
+x_henon,20,t3760-3819,k-means seed 6,0.000730763323
+x_henon,20,t3760-3819,k-means seed 7,0.000713540447
+x_henon,20,t3760-3819,k-means seed 8,0.000716630706
+x_henon,20,t3760-3819,k-means seed 9,0.000717311037
+x_henon,20,t3760-3819,Gaussian mixture,0.00070132979
+x_henon,20,t3760-3819,random windows,0.00074206157
+x_henon,20,t3820-3879,k-means seed 0,0.000606711987
+x_henon,20,t3820-3879,k-means seed 1,0.00064563017
+x_henon,20,t3820-3879,k-means seed 2,0.000681792241
+x_henon,20,t3820-3879,k-means seed 3,0.000570170419
+x_henon,20,t3820-3879,k-means seed 4,0.000608544998
+x_henon,20,t3820-3879,k-means seed 5,0.000672134232
+x_henon,20,t3820-3879,k-means seed 6,0.000613117259
+x_henon,20,t3820-3879,k-means seed 7,0.000617486343
+x_henon,20,t3820-3879,k-means seed 8,0.000612515893
+x_henon,20,t3820-3879,k-means seed 9,0.000638130202
+x_henon,20,t3820-3879,Gaussian mixture,0.000620239953
+x_henon,20,t3820-3879,random windows,0.00064667938
+x_henon,20,t3880-3939,k-means seed 0,0.000576066728
+x_henon,20,t3880-3939,k-means seed 1,0.000581283751
+x_henon,20,t3880-3939,k-means seed 2,0.000585616
+x_henon,20,t3880-3939,k-means seed 3,0.000565086013
+x_henon,20,t3880-3939,k-means seed 4,0.000545828403
+x_henon,20,t3880-3939,k-means seed 5,0.000583180652
+x_henon,20,t3880-3939,k-means seed 6,0.000557291322
+x_henon,20,t3880-3939,k-means seed 7,0.000560027375
+x_henon,20,t3880-3939,k-means seed 8,0.000611836792
+x_henon,20,t3880-3939,k-means seed 9,0.000552491576
+x_henon,20,t3880-3939,Gaussian mixture,0.00059408727
+x_henon,20,t3880-3939,random windows,0.000634481852
+x_m4_hourly,20,t768-827,k-means seed 0,0.0678461003
+x_m4_hourly,20,t768-827,k-means seed 1,0.065349579
+x_m4_hourly,20,t768-827,k-means seed 2,0.0666897059
+x_m4_hourly,20,t768-827,k-means seed 3,0.0675588596
+x_m4_hourly,20,t768-827,k-means seed 4,0.0718280997
+x_m4_hourly,20,t768-827,k-means seed 5,0.0648384527
+x_m4_hourly,20,t768-827,k-means seed 6,0.0736770654
+x_m4_hourly,20,t768-827,k-means seed 7,0.0657249311
+x_m4_hourly,20,t768-827,k-means seed 8,0.0653255076
+x_m4_hourly,20,t768-827,k-means seed 9,0.0659221696
+x_m4_hourly,20,t768-827,Gaussian mixture,0.0662550614
+x_m4_hourly,20,t768-827,random windows,0.0698106805
+x_henon,20,t3940-3999,k-means seed 0,0.000750789431
+x_henon,20,t3940-3999,k-means seed 1,0.000659339058
+x_henon,20,t3940-3999,k-means seed 2,0.000685473134
+x_henon,20,t3940-3999,k-means seed 3,0.000675201348
+x_henon,20,t3940-3999,k-means seed 4,0.00067866952
+x_henon,20,t3940-3999,k-means seed 5,0.000680106079
+x_henon,20,t3940-3999,k-means seed 6,0.000657555642
+x_henon,20,t3940-3999,k-means seed 7,0.000696054606
+x_henon,20,t3940-3999,k-means seed 8,0.000658853288
+x_henon,20,t3940-3999,k-means seed 9,0.00070893869
+x_henon,20,t3940-3999,Gaussian mixture,0.000717156866
+x_henon,20,t3940-3999,random windows,0.00066568955
+x_m4_hourly,20,t828-887,k-means seed 0,0.0785870956
+x_m4_hourly,20,t828-887,k-means seed 1,0.0796671266
+x_m4_hourly,20,t828-887,k-means seed 2,0.075599354
+x_m4_hourly,20,t828-887,k-means seed 3,0.0819130679
+x_m4_hourly,20,t828-887,k-means seed 4,0.0764319457
+x_m4_hourly,20,t828-887,k-means seed 5,0.0788448864
+x_m4_hourly,20,t828-887,k-means seed 6,0.0780349916
+x_m4_hourly,20,t828-887,k-means seed 7,0.0772305483
+x_m4_hourly,20,t828-887,k-means seed 8,0.0778016103
+x_m4_hourly,20,t828-887,k-means seed 9,0.0777739953
+x_m4_hourly,20,t828-887,Gaussian mixture,0.0774014979
+x_m4_hourly,20,t828-887,random windows,0.0772426805
+x_m4_hourly,20,t888-947,k-means seed 0,0.0832662039
+x_m4_hourly,20,t888-947,k-means seed 1,0.0826216103
+x_m4_hourly,20,t888-947,k-means seed 2,0.0820777617
+x_m4_hourly,20,t888-947,k-means seed 3,0.0818703704
+x_m4_hourly,20,t888-947,k-means seed 4,0.0833120461
+x_m4_hourly,20,t888-947,k-means seed 5,0.0817278138
+x_m4_hourly,20,t888-947,k-means seed 6,0.0833658025
+x_m4_hourly,20,t888-947,k-means seed 7,0.0857397358
+x_m4_hourly,20,t888-947,k-means seed 8,0.0847584724
+x_m4_hourly,20,t888-947,k-means seed 9,0.0813941843
+x_m4_hourly,20,t888-947,Gaussian mixture,0.0828567608
+x_m4_hourly,20,t888-947,random windows,0.0835956015
+x_m4_hourly,20,t948-1007,k-means seed 0,0.0816148539
+x_m4_hourly,20,t948-1007,k-means seed 1,0.0794014745
+x_m4_hourly,20,t948-1007,k-means seed 2,0.0781973967
+x_m4_hourly,20,t948-1007,k-means seed 3,0.0802211383
+x_m4_hourly,20,t948-1007,k-means seed 4,0.0803285874
+x_m4_hourly,20,t948-1007,k-means seed 5,0.0804325009
+x_m4_hourly,20,t948-1007,k-means seed 6,0.0792669144
+x_m4_hourly,20,t948-1007,k-means seed 7,0.0829074953
+x_m4_hourly,20,t948-1007,k-means seed 8,0.0846219802
+x_m4_hourly,20,t948-1007,k-means seed 9,0.0768216209
+x_m4_hourly,20,t948-1007,Gaussian mixture,0.0781649034
+x_m4_hourly,20,t948-1007,random windows,0.0847197011
+x_monash_kdd_cup_2018,20,t3700-3759,k-means seed 0,2.97860735
+x_monash_kdd_cup_2018,20,t3700-3759,k-means seed 1,2.9714357
+x_monash_kdd_cup_2018,20,t3700-3759,k-means seed 2,2.97599246
+x_monash_kdd_cup_2018,20,t3700-3759,k-means seed 3,2.97644479
+x_monash_kdd_cup_2018,20,t3700-3759,k-means seed 4,2.97783225
+x_monash_kdd_cup_2018,20,t3700-3759,k-means seed 5,2.98068421
+x_monash_kdd_cup_2018,20,t3700-3759,k-means seed 6,2.98733719
+x_monash_kdd_cup_2018,20,t3700-3759,k-means seed 7,2.97182224
+x_monash_kdd_cup_2018,20,t3700-3759,k-means seed 8,2.96716563
+x_monash_kdd_cup_2018,20,t3700-3759,k-means seed 9,2.98839022
+x_monash_kdd_cup_2018,20,t3700-3759,Gaussian mixture,2.98445074
+x_monash_kdd_cup_2018,20,t3700-3759,random windows,3.01612651
+x_mackey_glass30,20,t3760-3819,k-means seed 0,0.000843544659
+x_mackey_glass30,20,t3760-3819,k-means seed 1,0.000853428762
+x_mackey_glass30,20,t3760-3819,k-means seed 2,0.000820674877
+x_mackey_glass30,20,t3760-3819,k-means seed 3,0.000854100087
+x_mackey_glass30,20,t3760-3819,k-means seed 4,0.000826952579
+x_mackey_glass30,20,t3760-3819,k-means seed 5,0.000844169775
+x_mackey_glass30,20,t3760-3819,k-means seed 6,0.000856728103
+x_mackey_glass30,20,t3760-3819,k-means seed 7,0.000846938965
+x_mackey_glass30,20,t3760-3819,k-means seed 8,0.000874386912
+x_mackey_glass30,20,t3760-3819,k-means seed 9,0.000837413688
+x_mackey_glass30,20,t3760-3819,Gaussian mixture,0.000827988518
+x_mackey_glass30,20,t3760-3819,random windows,0.000855027757
+x_mackey_glass30,20,t3820-3879,k-means seed 0,0.000963505356
+x_mackey_glass30,20,t3820-3879,k-means seed 1,0.000971221543
+x_mackey_glass30,20,t3820-3879,k-means seed 2,0.000941130618
+x_mackey_glass30,20,t3820-3879,k-means seed 3,0.000959470622
+x_mackey_glass30,20,t3820-3879,k-means seed 4,0.000975168977
+x_mackey_glass30,20,t3820-3879,k-means seed 5,0.000961462748
+x_mackey_glass30,20,t3820-3879,k-means seed 6,0.000966772674
+x_mackey_glass30,20,t3820-3879,k-means seed 7,0.000967935887
+x_mackey_glass30,20,t3820-3879,k-means seed 8,0.00095848683
+x_mackey_glass30,20,t3820-3879,k-means seed 9,0.000943700356
+x_mackey_glass30,20,t3820-3879,Gaussian mixture,0.000974901294
+x_mackey_glass30,20,t3820-3879,random windows,0.000942981671
+MackeyGlass,10,t782-841,k-means seed 0,0.00197952354
+MackeyGlass,10,t782-841,k-means seed 1,0.00178663437
+MackeyGlass,10,t782-841,k-means seed 2,0.00186295909
+MackeyGlass,10,t782-841,k-means seed 3,0.00198632414
+MackeyGlass,10,t782-841,k-means seed 4,0.00186755787
+MackeyGlass,10,t782-841,k-means seed 5,0.00166799449
+MackeyGlass,10,t782-841,k-means seed 6,0.00186385916
+MackeyGlass,10,t782-841,k-means seed 7,0.0017908709
+MackeyGlass,10,t782-841,k-means seed 8,0.00180054781
+MackeyGlass,10,t782-841,k-means seed 9,0.00181468333
+MackeyGlass,10,t782-841,Gaussian mixture,0.00165491212
+MackeyGlass,10,t782-841,random windows,0.00198280251
+MackeyGlass,10,t962-1021,k-means seed 0,0.00144791191
+MackeyGlass,10,t962-1021,k-means seed 1,0.00148764636
+MackeyGlass,10,t962-1021,k-means seed 2,0.00148277741
+MackeyGlass,10,t962-1021,k-means seed 3,0.00142657913
+MackeyGlass,10,t962-1021,k-means seed 4,0.00146920242
+MackeyGlass,10,t962-1021,k-means seed 5,0.00148249759
+MackeyGlass,10,t962-1021,k-means seed 6,0.00142371665
+MackeyGlass,10,t962-1021,k-means seed 7,0.00143091242
+MackeyGlass,10,t962-1021,k-means seed 8,0.00148180749
+MackeyGlass,10,t962-1021,k-means seed 9,0.00141762331
+MackeyGlass,10,t962-1021,Gaussian mixture,0.00144411293
+MackeyGlass,10,t962-1021,random windows,0.00148209951
+MackeyGlass,10,t902-961,k-means seed 0,0.000732817449
+MackeyGlass,10,t902-961,k-means seed 1,0.000728480958
+MackeyGlass,10,t902-961,k-means seed 2,0.000754546859
+MackeyGlass,10,t902-961,k-means seed 3,0.000730583484
+MackeyGlass,10,t902-961,k-means seed 4,0.000709555556
+MackeyGlass,10,t902-961,k-means seed 5,0.000685935857
+MackeyGlass,10,t902-961,k-means seed 6,0.000788976693
+MackeyGlass,10,t902-961,k-means seed 7,0.00076048468
+MackeyGlass,10,t902-961,k-means seed 8,0.000720530649
+MackeyGlass,10,t902-961,k-means seed 9,0.000706927029
+MackeyGlass,10,t902-961,Gaussian mixture,0.000722303375
+MackeyGlass,10,t902-961,random windows,0.000750997918
+co2_weekly,10,t2044-2103,k-means seed 0,0.475199087
+co2_weekly,10,t2044-2103,k-means seed 1,0.475039201
+co2_weekly,10,t2044-2103,k-means seed 2,0.474371962
+co2_weekly,10,t2044-2103,k-means seed 3,0.474296978
+co2_weekly,10,t2044-2103,k-means seed 4,0.473166372
+co2_weekly,10,t2044-2103,k-means seed 5,0.472218724
+co2_weekly,10,t2044-2103,k-means seed 6,0.472863009
+co2_weekly,10,t2044-2103,k-means seed 7,0.471484635
+co2_weekly,10,t2044-2103,k-means seed 8,0.475920354
+co2_weekly,10,t2044-2103,k-means seed 9,0.473332544
+co2_weekly,10,t2044-2103,Gaussian mixture,0.472484759
+co2_weekly,10,t2044-2103,random windows,0.478923211
+x_monash_pedestrian_counts,20,t3880-3939,k-means seed 0,59.4287046
+x_monash_pedestrian_counts,20,t3880-3939,k-means seed 1,61.8071804
+x_monash_pedestrian_counts,20,t3880-3939,k-means seed 2,44.3870327
+x_monash_pedestrian_counts,20,t3880-3939,k-means seed 3,57.8342147
+x_monash_pedestrian_counts,20,t3880-3939,k-means seed 4,54.1155874
+x_monash_pedestrian_counts,20,t3880-3939,k-means seed 5,68.9503878
+x_monash_pedestrian_counts,20,t3880-3939,k-means seed 6,51.6766017
+x_monash_pedestrian_counts,20,t3880-3939,k-means seed 7,65.888641
+x_monash_pedestrian_counts,20,t3880-3939,k-means seed 8,57.655484
+x_monash_pedestrian_counts,20,t3880-3939,k-means seed 9,55.825407
+x_monash_pedestrian_counts,20,t3880-3939,Gaussian mixture,45.514393
+x_monash_pedestrian_counts,20,t3880-3939,random windows,43.12205
+Sunspots,10,t3145-3204,k-means seed 0,20.7205151
+Sunspots,10,t3145-3204,k-means seed 1,20.4049731
+Sunspots,10,t3145-3204,k-means seed 2,20.0918627
+Sunspots,10,t3145-3204,k-means seed 3,20.2786101
+Sunspots,10,t3145-3204,k-means seed 4,20.6901192
+Sunspots,10,t3145-3204,k-means seed 5,20.2325287
+Sunspots,10,t3145-3204,k-means seed 6,20.4046221
+Sunspots,10,t3145-3204,k-means seed 7,20.4724898
+Sunspots,10,t3145-3204,k-means seed 8,20.2577811
+Sunspots,10,t3145-3204,k-means seed 9,20.2289482
+Sunspots,10,t3145-3204,Gaussian mixture,20.3171442
+Sunspots,10,t3145-3204,random windows,20.5010136
+co2_weekly,10,t2104-2163,k-means seed 0,0.540972351
+co2_weekly,10,t2104-2163,k-means seed 1,0.536439419
+co2_weekly,10,t2104-2163,k-means seed 2,0.535138536
+co2_weekly,10,t2104-2163,k-means seed 3,0.536527267
+co2_weekly,10,t2104-2163,k-means seed 4,0.537631281
+co2_weekly,10,t2104-2163,k-means seed 5,0.538263685
+co2_weekly,10,t2104-2163,k-means seed 6,0.539954671
+co2_weekly,10,t2104-2163,k-means seed 7,0.53745346
+co2_weekly,10,t2104-2163,k-means seed 8,0.537330086
+co2_weekly,10,t2104-2163,k-means seed 9,0.536001037
+co2_weekly,10,t2104-2163,Gaussian mixture,0.54002652
+co2_weekly,10,t2104-2163,random windows,0.53366042
+elnino_monthly,10,t603-645,k-means seed 0,0.490606455
+elnino_monthly,10,t603-645,k-means seed 1,0.508738131
+elnino_monthly,10,t603-645,k-means seed 2,0.512493732
+elnino_monthly,10,t603-645,k-means seed 3,0.500989294
+elnino_monthly,10,t603-645,k-means seed 4,0.501981504
+elnino_monthly,10,t603-645,k-means seed 5,0.499449765
+elnino_monthly,10,t603-645,k-means seed 6,0.489620358
+elnino_monthly,10,t603-645,k-means seed 7,0.518836089
+elnino_monthly,10,t603-645,k-means seed 8,0.490185746
+elnino_monthly,10,t603-645,k-means seed 9,0.493720972
+elnino_monthly,10,t603-645,Gaussian mixture,0.49486937
+elnino_monthly,10,t603-645,random windows,0.477039313
+co2_weekly,10,t2224-2283,k-means seed 0,0.366768161
+co2_weekly,10,t2224-2283,k-means seed 1,0.365539425
+co2_weekly,10,t2224-2283,k-means seed 2,0.369563288
+co2_weekly,10,t2224-2283,k-means seed 3,0.361106757
+co2_weekly,10,t2224-2283,k-means seed 4,0.37122453
+co2_weekly,10,t2224-2283,k-means seed 5,0.365565368
+co2_weekly,10,t2224-2283,k-means seed 6,0.361722148
+co2_weekly,10,t2224-2283,k-means seed 7,0.363398794
+co2_weekly,10,t2224-2283,k-means seed 8,0.359264776
+co2_weekly,10,t2224-2283,k-means seed 9,0.365877289
+co2_weekly,10,t2224-2283,Gaussian mixture,0.369093389
+co2_weekly,10,t2224-2283,random windows,0.376255039
+elnino_monthly,10,t689-731,k-means seed 0,0.480381646
+elnino_monthly,10,t689-731,k-means seed 1,0.502891916
+elnino_monthly,10,t689-731,k-means seed 2,0.468078889
+elnino_monthly,10,t689-731,k-means seed 3,0.485897816
+elnino_monthly,10,t689-731,k-means seed 4,0.494331137
+elnino_monthly,10,t689-731,k-means seed 5,0.48946014
+elnino_monthly,10,t689-731,k-means seed 6,0.481803208
+elnino_monthly,10,t689-731,k-means seed 7,0.481573265
+elnino_monthly,10,t689-731,k-means seed 8,0.484158239
+elnino_monthly,10,t689-731,k-means seed 9,0.476793417
+elnino_monthly,10,t689-731,Gaussian mixture,0.494185237
+elnino_monthly,10,t689-731,random windows,0.506085948
+Sunspots,10,t3205-3264,k-means seed 0,8.85789456
+Sunspots,10,t3205-3264,k-means seed 1,8.96505049
+Sunspots,10,t3205-3264,k-means seed 2,8.95230161
+Sunspots,10,t3205-3264,k-means seed 3,9.06734836
+Sunspots,10,t3205-3264,k-means seed 4,9.03125104
+Sunspots,10,t3205-3264,k-means seed 5,8.91818498
+Sunspots,10,t3205-3264,k-means seed 6,9.15260727
+Sunspots,10,t3205-3264,k-means seed 7,8.86646528
+Sunspots,10,t3205-3264,k-means seed 8,9.09730796
+Sunspots,10,t3205-3264,k-means seed 9,9.02370549
+Sunspots,10,t3205-3264,Gaussian mixture,8.89067809
+Sunspots,10,t3205-3264,random windows,9.02573246
+etth2,10,t3760-3819,k-means seed 0,0.627592173
+etth2,10,t3760-3819,k-means seed 1,0.617052464
+etth2,10,t3760-3819,k-means seed 2,0.623264542
+etth2,10,t3760-3819,k-means seed 3,0.620025896
+etth2,10,t3760-3819,k-means seed 4,0.620545104
+etth2,10,t3760-3819,k-means seed 5,0.626496242
+etth2,10,t3760-3819,k-means seed 6,0.596913157
+etth2,10,t3760-3819,k-means seed 7,0.620421272
+etth2,10,t3760-3819,k-means seed 8,0.625457809
+etth2,10,t3760-3819,k-means seed 9,0.614715102
+etth2,10,t3760-3819,Gaussian mixture,0.628691952
+etth2,10,t3760-3819,random windows,0.649517939
+etth2,10,t3820-3879,k-means seed 0,0.912880591
+etth2,10,t3820-3879,k-means seed 1,0.918315681
+etth2,10,t3820-3879,k-means seed 2,0.893013269
+etth2,10,t3820-3879,k-means seed 3,0.922534241
+etth2,10,t3820-3879,k-means seed 4,0.899048185
+etth2,10,t3820-3879,k-means seed 5,0.917992948
+etth2,10,t3820-3879,k-means seed 6,0.917260376
+etth2,10,t3820-3879,k-means seed 7,0.918822163
+etth2,10,t3820-3879,k-means seed 8,0.913476945
+etth2,10,t3820-3879,k-means seed 9,0.899681038
+etth2,10,t3820-3879,Gaussian mixture,0.908821239
+etth2,10,t3820-3879,random windows,0.927298591
+heldout_ercot,10,t3760-3819,k-means seed 0,209.088195
+heldout_ercot,10,t3760-3819,k-means seed 1,212.783069
+heldout_ercot,10,t3760-3819,k-means seed 2,206.340311
+heldout_ercot,10,t3760-3819,k-means seed 3,206.775003
+heldout_ercot,10,t3760-3819,k-means seed 4,203.971648
+heldout_ercot,10,t3760-3819,k-means seed 5,205.972861
+heldout_ercot,10,t3760-3819,k-means seed 6,208.166663
+heldout_ercot,10,t3760-3819,k-means seed 7,212.678584
+heldout_ercot,10,t3760-3819,k-means seed 8,210.066943
+heldout_ercot,10,t3760-3819,k-means seed 9,207.001458
+heldout_ercot,10,t3760-3819,Gaussian mixture,211.176547
+heldout_ercot,10,t3760-3819,random windows,210.901553
+heldout_ercot,10,t3700-3759,k-means seed 0,146.606857
+heldout_ercot,10,t3700-3759,k-means seed 1,151.619762
+heldout_ercot,10,t3700-3759,k-means seed 2,144.995844
+heldout_ercot,10,t3700-3759,k-means seed 3,147.338693
+heldout_ercot,10,t3700-3759,k-means seed 4,149.187553
+heldout_ercot,10,t3700-3759,k-means seed 5,148.145069
+heldout_ercot,10,t3700-3759,k-means seed 6,145.193202
+heldout_ercot,10,t3700-3759,k-means seed 7,147.741417
+heldout_ercot,10,t3700-3759,k-means seed 8,148.903447
+heldout_ercot,10,t3700-3759,k-means seed 9,143.850119
+heldout_ercot,10,t3700-3759,Gaussian mixture,146.40434
+heldout_ercot,10,t3700-3759,random windows,148.364235
+heldout_ercot,10,t3820-3879,k-means seed 0,147.055494
+heldout_ercot,10,t3820-3879,k-means seed 1,152.969107
+heldout_ercot,10,t3820-3879,k-means seed 2,154.295437
+heldout_ercot,10,t3820-3879,k-means seed 3,149.975602
+heldout_ercot,10,t3820-3879,k-means seed 4,154.784415
+heldout_ercot,10,t3820-3879,k-means seed 5,155.016723
+heldout_ercot,10,t3820-3879,k-means seed 6,152.808464
+heldout_ercot,10,t3820-3879,k-means seed 7,156.03039
+heldout_ercot,10,t3820-3879,k-means seed 8,151.337243
+heldout_ercot,10,t3820-3879,k-means seed 9,154.527689
+heldout_ercot,10,t3820-3879,Gaussian mixture,151.881273
+heldout_ercot,10,t3820-3879,random windows,151.624464
+heldout_ercot,10,t3880-3939,k-means seed 0,175.727995
+heldout_ercot,10,t3880-3939,k-means seed 1,173.336249
+heldout_ercot,10,t3880-3939,k-means seed 2,174.352161
+heldout_ercot,10,t3880-3939,k-means seed 3,173.256985
+heldout_ercot,10,t3880-3939,k-means seed 4,177.123895
+heldout_ercot,10,t3880-3939,k-means seed 5,179.656184
+heldout_ercot,10,t3880-3939,k-means seed 6,177.926353
+heldout_ercot,10,t3880-3939,k-means seed 7,168.509872
+heldout_ercot,10,t3880-3939,k-means seed 8,174.242662
+heldout_ercot,10,t3880-3939,k-means seed 9,179.183095
+heldout_ercot,10,t3880-3939,Gaussian mixture,176.88204
+heldout_ercot,10,t3880-3939,random windows,177.049862
+heldout_ercot,10,t3940-3999,k-means seed 0,175.285419
+heldout_ercot,10,t3940-3999,k-means seed 1,174.219007
+heldout_ercot,10,t3940-3999,k-means seed 2,174.536252
+heldout_ercot,10,t3940-3999,k-means seed 3,174.083144
+heldout_ercot,10,t3940-3999,k-means seed 4,173.353512
+heldout_ercot,10,t3940-3999,k-means seed 5,172.4694
+heldout_ercot,10,t3940-3999,k-means seed 6,174.378725
+heldout_ercot,10,t3940-3999,k-means seed 7,172.59387
+heldout_ercot,10,t3940-3999,k-means seed 8,174.096076
+heldout_ercot,10,t3940-3999,k-means seed 9,173.060676
+heldout_ercot,10,t3940-3999,Gaussian mixture,172.563057
+heldout_ercot,10,t3940-3999,random windows,169.217608
+heldout_lorenz96,10,t3700-3759,k-means seed 0,0.0591879941
+heldout_lorenz96,10,t3700-3759,k-means seed 1,0.0586845319
+heldout_lorenz96,10,t3700-3759,k-means seed 2,0.0590356341
+heldout_lorenz96,10,t3700-3759,k-means seed 3,0.0592550457
+heldout_lorenz96,10,t3700-3759,k-means seed 4,0.0596200979
+heldout_lorenz96,10,t3700-3759,k-means seed 5,0.0591055677
+heldout_lorenz96,10,t3700-3759,k-means seed 6,0.059170137
+heldout_lorenz96,10,t3700-3759,k-means seed 7,0.059282669
+heldout_lorenz96,10,t3700-3759,k-means seed 8,0.0591839367
+heldout_lorenz96,10,t3700-3759,k-means seed 9,0.0589297225
+heldout_lorenz96,10,t3700-3759,Gaussian mixture,0.0592789445
+heldout_lorenz96,10,t3700-3759,random windows,0.0593697006
+lorenz,10,t2760-2819,k-means seed 0,0.00797266691
+lorenz,10,t2760-2819,k-means seed 1,0.00863603012
+lorenz,10,t2760-2819,k-means seed 2,0.00821557995
+lorenz,10,t2760-2819,k-means seed 3,0.00863287302
+lorenz,10,t2760-2819,k-means seed 4,0.00894207286
+lorenz,10,t2760-2819,k-means seed 5,0.00771308657
+lorenz,10,t2760-2819,k-means seed 6,0.00811728556
+lorenz,10,t2760-2819,k-means seed 7,0.00849954511
+lorenz,10,t2760-2819,k-means seed 8,0.00808322999
+lorenz,10,t2760-2819,k-means seed 9,0.00859475191
+lorenz,10,t2760-2819,Gaussian mixture,0.00853210468
+lorenz,10,t2760-2819,random windows,0.00829956608
+lorenz,10,t2820-2879,k-means seed 0,0.00425558604
+lorenz,10,t2820-2879,k-means seed 1,0.00330963772
+lorenz,10,t2820-2879,k-means seed 2,0.00411408969
+lorenz,10,t2820-2879,k-means seed 3,0.00348344917
+lorenz,10,t2820-2879,k-means seed 4,0.00433231368
+lorenz,10,t2820-2879,k-means seed 5,0.00419402985
+lorenz,10,t2820-2879,k-means seed 6,0.00371610423
+lorenz,10,t2820-2879,k-means seed 7,0.00420294653
+lorenz,10,t2820-2879,k-means seed 8,0.00352049915
+lorenz,10,t2820-2879,k-means seed 9,0.00398113971
+lorenz,10,t2820-2879,Gaussian mixture,0.00379232395
+lorenz,10,t2820-2879,random windows,0.00361389233
+lorenz,10,t2880-2939,k-means seed 0,0.00694741636
+lorenz,10,t2880-2939,k-means seed 1,0.00717727866
+lorenz,10,t2880-2939,k-means seed 2,0.00749134566
+lorenz,10,t2880-2939,k-means seed 3,0.0072729161
+lorenz,10,t2880-2939,k-means seed 4,0.00733794986
+lorenz,10,t2880-2939,k-means seed 5,0.00746625156
+lorenz,10,t2880-2939,k-means seed 6,0.0076495027
+lorenz,10,t2880-2939,k-means seed 7,0.00670901353
+lorenz,10,t2880-2939,k-means seed 8,0.00746835638
+lorenz,10,t2880-2939,k-means seed 9,0.00773881012
+lorenz,10,t2880-2939,Gaussian mixture,0.00774579438
+lorenz,10,t2880-2939,random windows,0.00734763681
+lorenz_noisy,10,t2700-2759,k-means seed 0,0.105606951
+lorenz_noisy,10,t2700-2759,k-means seed 1,0.10047307
+lorenz_noisy,10,t2700-2759,k-means seed 2,0.101056646
+lorenz_noisy,10,t2700-2759,k-means seed 3,0.100702866
+lorenz_noisy,10,t2700-2759,k-means seed 4,0.101487716
+lorenz_noisy,10,t2700-2759,k-means seed 5,0.10114871
+lorenz_noisy,10,t2700-2759,k-means seed 6,0.101956684
+lorenz_noisy,10,t2700-2759,k-means seed 7,0.102382743
+lorenz_noisy,10,t2700-2759,k-means seed 8,0.105447382
+lorenz_noisy,10,t2700-2759,k-means seed 9,0.100079645
+lorenz_noisy,10,t2700-2759,Gaussian mixture,0.100307152
+lorenz_noisy,10,t2700-2759,random windows,0.103366932
+lorenz,10,t2940-2999,k-means seed 0,0.00637419581
+lorenz,10,t2940-2999,k-means seed 1,0.00696714924
+lorenz,10,t2940-2999,k-means seed 2,0.00728826896
+lorenz,10,t2940-2999,k-means seed 3,0.00659912657
+lorenz,10,t2940-2999,k-means seed 4,0.0068402978
+lorenz,10,t2940-2999,k-means seed 5,0.00626015409
+lorenz,10,t2940-2999,k-means seed 6,0.00576988159
+lorenz,10,t2940-2999,k-means seed 7,0.00665785254
+lorenz,10,t2940-2999,k-means seed 8,0.00648336927
+lorenz,10,t2940-2999,k-means seed 9,0.00697579515
+lorenz,10,t2940-2999,Gaussian mixture,0.00649214851
+lorenz,10,t2940-2999,random windows,0.0059763844
+lorenz_noisy,10,t2760-2819,k-means seed 0,0.113944816
+lorenz_noisy,10,t2760-2819,k-means seed 1,0.11627446
+lorenz_noisy,10,t2760-2819,k-means seed 2,0.114444867
+lorenz_noisy,10,t2760-2819,k-means seed 3,0.118150112
+lorenz_noisy,10,t2760-2819,k-means seed 4,0.116735572
+lorenz_noisy,10,t2760-2819,k-means seed 5,0.11609233
+lorenz_noisy,10,t2760-2819,k-means seed 6,0.113790487
+lorenz_noisy,10,t2760-2819,k-means seed 7,0.117341737
+lorenz_noisy,10,t2760-2819,k-means seed 8,0.116912787
+lorenz_noisy,10,t2760-2819,k-means seed 9,0.117588246
+lorenz_noisy,10,t2760-2819,Gaussian mixture,0.11696744
+lorenz_noisy,10,t2760-2819,random windows,0.116317951
+lorenz_noisy,10,t2820-2879,k-means seed 0,0.118210977
+lorenz_noisy,10,t2820-2879,k-means seed 1,0.115505885
+lorenz_noisy,10,t2820-2879,k-means seed 2,0.117215128
+lorenz_noisy,10,t2820-2879,k-means seed 3,0.116018903
+lorenz_noisy,10,t2820-2879,k-means seed 4,0.120777123
+lorenz_noisy,10,t2820-2879,k-means seed 5,0.117152474
+lorenz_noisy,10,t2820-2879,k-means seed 6,0.116597707
+lorenz_noisy,10,t2820-2879,k-means seed 7,0.119558122
+lorenz_noisy,10,t2820-2879,k-means seed 8,0.115199531
+lorenz_noisy,10,t2820-2879,k-means seed 9,0.116596652
+lorenz_noisy,10,t2820-2879,Gaussian mixture,0.11743919
+lorenz_noisy,10,t2820-2879,random windows,0.116139718
+rossler,10,t2700-2759,k-means seed 0,0.00358156231
+rossler,10,t2700-2759,k-means seed 1,0.00347103602
+rossler,10,t2700-2759,k-means seed 2,0.00373228929
+rossler,10,t2700-2759,k-means seed 3,0.00459998368
+rossler,10,t2700-2759,k-means seed 4,0.00291960503
+rossler,10,t2700-2759,k-means seed 5,0.00306076232
+rossler,10,t2700-2759,k-means seed 6,0.00343750971
+rossler,10,t2700-2759,k-means seed 7,0.00291814173
+rossler,10,t2700-2759,k-means seed 8,0.00378248735
+rossler,10,t2700-2759,k-means seed 9,0.00361473647
+rossler,10,t2700-2759,Gaussian mixture,0.0035970184
+rossler,10,t2700-2759,random windows,0.00293134557
+rossler,10,t2760-2819,k-means seed 0,0.00205333825
+rossler,10,t2760-2819,k-means seed 1,0.00229274657
+rossler,10,t2760-2819,k-means seed 2,0.00207050157
+rossler,10,t2760-2819,k-means seed 3,0.00200111284
+rossler,10,t2760-2819,k-means seed 4,0.00250547469
+rossler,10,t2760-2819,k-means seed 5,0.00256905496
+rossler,10,t2760-2819,k-means seed 6,0.00213024319
+rossler,10,t2760-2819,k-means seed 7,0.00208274693
+rossler,10,t2760-2819,k-means seed 8,0.00222122736
+rossler,10,t2760-2819,k-means seed 9,0.00220936755
+rossler,10,t2760-2819,Gaussian mixture,0.00241470926
+rossler,10,t2760-2819,random windows,0.00229963843
+rossler,10,t2820-2879,k-means seed 0,0.00280662608
+rossler,10,t2820-2879,k-means seed 1,0.00295358046
+rossler,10,t2820-2879,k-means seed 2,0.00290356823
+rossler,10,t2820-2879,k-means seed 3,0.00281329769
+rossler,10,t2820-2879,k-means seed 4,0.00279632945
+rossler,10,t2820-2879,k-means seed 5,0.00275357868
+rossler,10,t2820-2879,k-means seed 6,0.00239618691
+rossler,10,t2820-2879,k-means seed 7,0.00274204707
+rossler,10,t2820-2879,k-means seed 8,0.00312329801
+rossler,10,t2820-2879,k-means seed 9,0.00328761676
+rossler,10,t2820-2879,Gaussian mixture,0.00256838576
+rossler,10,t2820-2879,random windows,0.00250439654
+lorenz_noisy,10,t2940-2999,k-means seed 0,0.137282825
+lorenz_noisy,10,t2940-2999,k-means seed 1,0.140280873
+lorenz_noisy,10,t2940-2999,k-means seed 2,0.137606199
+lorenz_noisy,10,t2940-2999,k-means seed 3,0.13413692
+lorenz_noisy,10,t2940-2999,k-means seed 4,0.135752503
+lorenz_noisy,10,t2940-2999,k-means seed 5,0.137019283
+lorenz_noisy,10,t2940-2999,k-means seed 6,0.139210397
+lorenz_noisy,10,t2940-2999,k-means seed 7,0.145512966
+lorenz_noisy,10,t2940-2999,k-means seed 8,0.13523252
+lorenz_noisy,10,t2940-2999,k-means seed 9,0.135931549
+lorenz_noisy,10,t2940-2999,Gaussian mixture,0.136997363
+lorenz_noisy,10,t2940-2999,random windows,0.136523712
+rossler,10,t2880-2939,k-means seed 0,0.00169183313
+rossler,10,t2880-2939,k-means seed 1,0.00273906431
+rossler,10,t2880-2939,k-means seed 2,0.00223433314
+rossler,10,t2880-2939,k-means seed 3,0.00224118192
+rossler,10,t2880-2939,k-means seed 4,0.0023405456
+rossler,10,t2880-2939,k-means seed 5,0.00191082702
+rossler,10,t2880-2939,k-means seed 6,0.00179772708
+rossler,10,t2880-2939,k-means seed 7,0.00243444905
+rossler,10,t2880-2939,k-means seed 8,0.00235875641
+rossler,10,t2880-2939,k-means seed 9,0.0023371221
+rossler,10,t2880-2939,Gaussian mixture,0.00184913891
+rossler,10,t2880-2939,random windows,0.00243350342
+x_duffing,10,t3700-3759,k-means seed 0,0.000141097036
+x_duffing,10,t3700-3759,k-means seed 1,0.000139989491
+x_duffing,10,t3700-3759,k-means seed 2,0.000137829267
+x_duffing,10,t3700-3759,k-means seed 3,0.000136087264
+x_duffing,10,t3700-3759,k-means seed 4,0.000133029629
+x_duffing,10,t3700-3759,k-means seed 5,0.000137766056
+x_duffing,10,t3700-3759,k-means seed 6,0.00013516839
+x_duffing,10,t3700-3759,k-means seed 7,0.000139538355
+x_duffing,10,t3700-3759,k-means seed 8,0.000135867576
+x_duffing,10,t3700-3759,k-means seed 9,0.000135486277
+x_duffing,10,t3700-3759,Gaussian mixture,0.000134601302
+x_duffing,10,t3700-3759,random windows,0.000145608238
+x_duffing,10,t3820-3879,k-means seed 0,5.97195152e-05
+x_duffing,10,t3820-3879,k-means seed 1,5.22390978e-05
+x_duffing,10,t3820-3879,k-means seed 2,5.27484998e-05
+x_duffing,10,t3820-3879,k-means seed 3,5.18841036e-05
+x_duffing,10,t3820-3879,k-means seed 4,5.6577033e-05
+x_duffing,10,t3820-3879,k-means seed 5,5.22279844e-05
+x_duffing,10,t3820-3879,k-means seed 6,5.49484629e-05
+x_duffing,10,t3820-3879,k-means seed 7,5.37091865e-05
+x_duffing,10,t3820-3879,k-means seed 8,5.20465864e-05
+x_duffing,10,t3820-3879,k-means seed 9,5.77634945e-05
+x_duffing,10,t3820-3879,Gaussian mixture,5.14325193e-05
+x_duffing,10,t3820-3879,random windows,5.20141215e-05
+rossler,10,t2940-2999,k-means seed 0,0.00228670728
+rossler,10,t2940-2999,k-means seed 1,0.00200522166
+rossler,10,t2940-2999,k-means seed 2,0.00271655385
+rossler,10,t2940-2999,k-means seed 3,0.00232278908
+rossler,10,t2940-2999,k-means seed 4,0.0027669125
+rossler,10,t2940-2999,k-means seed 5,0.0022199758
+rossler,10,t2940-2999,k-means seed 6,0.00205950872
+rossler,10,t2940-2999,k-means seed 7,0.00183756043
+rossler,10,t2940-2999,k-means seed 8,0.0022504223
+rossler,10,t2940-2999,k-means seed 9,0.00235139309
+rossler,10,t2940-2999,Gaussian mixture,0.00254305668
+rossler,10,t2940-2999,random windows,0.00247526765
+x_duffing,10,t3880-3939,k-means seed 0,3.84890798e-05
+x_duffing,10,t3880-3939,k-means seed 1,4.04978582e-05
+x_duffing,10,t3880-3939,k-means seed 2,3.76541831e-05
+x_duffing,10,t3880-3939,k-means seed 3,3.56347325e-05
+x_duffing,10,t3880-3939,k-means seed 4,3.84113455e-05
+x_duffing,10,t3880-3939,k-means seed 5,4.08530573e-05
+x_duffing,10,t3880-3939,k-means seed 6,3.67726532e-05
+x_duffing,10,t3880-3939,k-means seed 7,3.73062512e-05
+x_duffing,10,t3880-3939,k-means seed 8,4.04464298e-05
+x_duffing,10,t3880-3939,k-means seed 9,3.70780735e-05
+x_duffing,10,t3880-3939,Gaussian mixture,3.9985779e-05
+x_duffing,10,t3880-3939,random windows,3.46957126e-05
+x_duffing,10,t3940-3999,k-means seed 0,4.50060349e-05
+x_duffing,10,t3940-3999,k-means seed 1,4.8915194e-05
+x_duffing,10,t3940-3999,k-means seed 2,4.91599225e-05
+x_duffing,10,t3940-3999,k-means seed 3,4.42777272e-05
+x_duffing,10,t3940-3999,k-means seed 4,4.95416619e-05
+x_duffing,10,t3940-3999,k-means seed 5,4.75818834e-05
+x_duffing,10,t3940-3999,k-means seed 6,4.34019485e-05
+x_duffing,10,t3940-3999,k-means seed 7,4.51799227e-05
+x_duffing,10,t3940-3999,k-means seed 8,4.98275616e-05
+x_duffing,10,t3940-3999,k-means seed 9,4.43936413e-05
+x_duffing,10,t3940-3999,Gaussian mixture,4.69871513e-05
+x_duffing,10,t3940-3999,random windows,4.81652606e-05
+x_henon,10,t3700-3759,k-means seed 0,0.000618615396
+x_henon,10,t3700-3759,k-means seed 1,0.000712028183
+x_henon,10,t3700-3759,k-means seed 2,0.000612625839
+x_henon,10,t3700-3759,k-means seed 3,0.000674317464
+x_henon,10,t3700-3759,k-means seed 4,0.000689647006
+x_henon,10,t3700-3759,k-means seed 5,0.000622403112
+x_henon,10,t3700-3759,k-means seed 6,0.000764826144
+x_henon,10,t3700-3759,k-means seed 7,0.000615288337
+x_henon,10,t3700-3759,k-means seed 8,0.000602648393
+x_henon,10,t3700-3759,k-means seed 9,0.000658301458
+x_henon,10,t3700-3759,Gaussian mixture,0.000624612151
+x_henon,10,t3700-3759,random windows,0.000612350706
+x_henon,10,t3880-3939,k-means seed 0,0.000660984956
+x_henon,10,t3880-3939,k-means seed 1,0.000594779958
+x_henon,10,t3880-3939,k-means seed 2,0.000584578325
+x_henon,10,t3880-3939,k-means seed 3,0.000584803971
+x_henon,10,t3880-3939,k-means seed 4,0.000530618032
+x_henon,10,t3880-3939,k-means seed 5,0.00052895732
+x_henon,10,t3880-3939,k-means seed 6,0.000581980307
+x_henon,10,t3880-3939,k-means seed 7,0.000549894799
+x_henon,10,t3880-3939,k-means seed 8,0.000576900776
+x_henon,10,t3880-3939,k-means seed 9,0.00071992456
+x_henon,10,t3880-3939,Gaussian mixture,0.000631641666
+x_henon,10,t3880-3939,random windows,0.000626292951
+x_henon,10,t3940-3999,k-means seed 0,0.000669967015
+x_henon,10,t3940-3999,k-means seed 1,0.000655422482
+x_henon,10,t3940-3999,k-means seed 2,0.000621411016
+x_henon,10,t3940-3999,k-means seed 3,0.000621008141
+x_henon,10,t3940-3999,k-means seed 4,0.000654862188
+x_henon,10,t3940-3999,k-means seed 5,0.000640841626
+x_henon,10,t3940-3999,k-means seed 6,0.000669916509
+x_henon,10,t3940-3999,k-means seed 7,0.000683611047
+x_henon,10,t3940-3999,k-means seed 8,0.000629251502
+x_henon,10,t3940-3999,k-means seed 9,0.000633025271
+x_henon,10,t3940-3999,Gaussian mixture,0.000657337159
+x_henon,10,t3940-3999,random windows,0.00068276893
+x_ikeda,10,t3700-3759,k-means seed 0,0.137115243
+x_ikeda,10,t3700-3759,k-means seed 1,0.146042571
+x_ikeda,10,t3700-3759,k-means seed 2,0.162371301
+x_ikeda,10,t3700-3759,k-means seed 3,0.161721216
+x_ikeda,10,t3700-3759,k-means seed 4,0.156695468
+x_ikeda,10,t3700-3759,k-means seed 5,0.158563759
+x_ikeda,10,t3700-3759,k-means seed 6,0.152067522
+x_ikeda,10,t3700-3759,k-means seed 7,0.145801803
+x_ikeda,10,t3700-3759,k-means seed 8,0.14927311
+x_ikeda,10,t3700-3759,k-means seed 9,0.148685251
+x_ikeda,10,t3700-3759,Gaussian mixture,0.1586206
+x_ikeda,10,t3700-3759,random windows,0.169588574
+x_ikeda,10,t3760-3819,k-means seed 0,0.115668178
+x_ikeda,10,t3760-3819,k-means seed 1,0.11337551
+x_ikeda,10,t3760-3819,k-means seed 2,0.114945995
+x_ikeda,10,t3760-3819,k-means seed 3,0.100578465
+x_ikeda,10,t3760-3819,k-means seed 4,0.115894719
+x_ikeda,10,t3760-3819,k-means seed 5,0.112961923
+x_ikeda,10,t3760-3819,k-means seed 6,0.11133281
+x_ikeda,10,t3760-3819,k-means seed 7,0.11246737
+x_ikeda,10,t3760-3819,k-means seed 8,0.130743126
+x_ikeda,10,t3760-3819,k-means seed 9,0.110501575
+x_ikeda,10,t3760-3819,Gaussian mixture,0.102052162
+x_ikeda,10,t3760-3819,random windows,0.115995975
+x_ikeda,10,t3820-3879,k-means seed 0,0.169582161
+x_ikeda,10,t3820-3879,k-means seed 1,0.169007498
+x_ikeda,10,t3820-3879,k-means seed 2,0.156940282
+x_ikeda,10,t3820-3879,k-means seed 3,0.149148699
+x_ikeda,10,t3820-3879,k-means seed 4,0.161629754
+x_ikeda,10,t3820-3879,k-means seed 5,0.15777124
+x_ikeda,10,t3820-3879,k-means seed 6,0.163122443
+x_ikeda,10,t3820-3879,k-means seed 7,0.165927251
+x_ikeda,10,t3820-3879,k-means seed 8,0.15854384
+x_ikeda,10,t3820-3879,k-means seed 9,0.164750186
+x_ikeda,10,t3820-3879,Gaussian mixture,0.154116533
+x_ikeda,10,t3820-3879,random windows,0.165887715
+x_ikeda,10,t3880-3939,k-means seed 0,0.145251064
+x_ikeda,10,t3880-3939,k-means seed 1,0.140580626
+x_ikeda,10,t3880-3939,k-means seed 2,0.152929195
+x_ikeda,10,t3880-3939,k-means seed 3,0.14483131
+x_ikeda,10,t3880-3939,k-means seed 4,0.158274052
+x_ikeda,10,t3880-3939,k-means seed 5,0.150602375
+x_ikeda,10,t3880-3939,k-means seed 6,0.152638615
+x_ikeda,10,t3880-3939,k-means seed 7,0.154293428
+x_ikeda,10,t3880-3939,k-means seed 8,0.145077772
+x_ikeda,10,t3880-3939,k-means seed 9,0.138054709
+x_ikeda,10,t3880-3939,Gaussian mixture,0.151986311
+x_ikeda,10,t3880-3939,random windows,0.150439566
+x_m4_hourly,10,t708-767,k-means seed 0,0.121598538
+x_m4_hourly,10,t708-767,k-means seed 1,0.129377165
+x_m4_hourly,10,t708-767,k-means seed 2,0.120965644
+x_m4_hourly,10,t708-767,k-means seed 3,0.127363538
+x_m4_hourly,10,t708-767,k-means seed 4,0.118759561
+x_m4_hourly,10,t708-767,k-means seed 5,0.126451701
+x_m4_hourly,10,t708-767,k-means seed 6,0.123009962
+x_m4_hourly,10,t708-767,k-means seed 7,0.122698668
+x_m4_hourly,10,t708-767,k-means seed 8,0.123345023
+x_m4_hourly,10,t708-767,k-means seed 9,0.124147364
+x_m4_hourly,10,t708-767,Gaussian mixture,0.127181833
+x_m4_hourly,10,t708-767,random windows,0.131156588
+x_ikeda,10,t3940-3999,k-means seed 0,0.104415975
+x_ikeda,10,t3940-3999,k-means seed 1,0.0962047682
+x_ikeda,10,t3940-3999,k-means seed 2,0.101479085
+x_ikeda,10,t3940-3999,k-means seed 3,0.0951961176
+x_ikeda,10,t3940-3999,k-means seed 4,0.0976210981
+x_ikeda,10,t3940-3999,k-means seed 5,0.0990832017
+x_ikeda,10,t3940-3999,k-means seed 6,0.102090555
+x_ikeda,10,t3940-3999,k-means seed 7,0.101293079
+x_ikeda,10,t3940-3999,k-means seed 8,0.0964775757
+x_ikeda,10,t3940-3999,k-means seed 9,0.103629681
+x_ikeda,10,t3940-3999,Gaussian mixture,0.109703272
+x_ikeda,10,t3940-3999,random windows,0.0989585069
+x_m4_hourly,10,t768-827,k-means seed 0,0.110997023
+x_m4_hourly,10,t768-827,k-means seed 1,0.109874654
+x_m4_hourly,10,t768-827,k-means seed 2,0.117695291
+x_m4_hourly,10,t768-827,k-means seed 3,0.122724276
+x_m4_hourly,10,t768-827,k-means seed 4,0.112568972
+x_m4_hourly,10,t768-827,k-means seed 5,0.113592628
+x_m4_hourly,10,t768-827,k-means seed 6,0.109196637
+x_m4_hourly,10,t768-827,k-means seed 7,0.126859405
+x_m4_hourly,10,t768-827,k-means seed 8,0.117436339
+x_m4_hourly,10,t768-827,k-means seed 9,0.110081266
+x_m4_hourly,10,t768-827,Gaussian mixture,0.118647567
+x_m4_hourly,10,t768-827,random windows,0.133257531
+x_m4_hourly,10,t828-887,k-means seed 0,0.0960235919
+x_m4_hourly,10,t828-887,k-means seed 1,0.102255364
+x_m4_hourly,10,t828-887,k-means seed 2,0.0941717193
+x_m4_hourly,10,t828-887,k-means seed 3,0.10358334
+x_m4_hourly,10,t828-887,k-means seed 4,0.0971915236
+x_m4_hourly,10,t828-887,k-means seed 5,0.104634158
+x_m4_hourly,10,t828-887,k-means seed 6,0.0979479106
+x_m4_hourly,10,t828-887,k-means seed 7,0.0970376052
+x_m4_hourly,10,t828-887,k-means seed 8,0.0817536427
+x_m4_hourly,10,t828-887,k-means seed 9,0.101719554
+x_m4_hourly,10,t828-887,Gaussian mixture,0.0832932702
+x_m4_hourly,10,t828-887,random windows,0.0945001727
+x_m4_hourly,10,t888-947,k-means seed 0,0.085691288
+x_m4_hourly,10,t888-947,k-means seed 1,0.101401424
+x_m4_hourly,10,t888-947,k-means seed 2,0.100450546
+x_m4_hourly,10,t888-947,k-means seed 3,0.0995204422
+x_m4_hourly,10,t888-947,k-means seed 4,0.101501614
+x_m4_hourly,10,t888-947,k-means seed 5,0.0856528235
+x_m4_hourly,10,t888-947,k-means seed 6,0.102805641
+x_m4_hourly,10,t888-947,k-means seed 7,0.105214621
+x_m4_hourly,10,t888-947,k-means seed 8,0.105506991
+x_m4_hourly,10,t888-947,k-means seed 9,0.103554541
+x_m4_hourly,10,t888-947,Gaussian mixture,0.108010637
+x_m4_hourly,10,t888-947,random windows,0.119374407
+x_m4_hourly,10,t948-1007,k-means seed 0,0.083058283
+x_m4_hourly,10,t948-1007,k-means seed 1,0.0849679479
+x_m4_hourly,10,t948-1007,k-means seed 2,0.0822605798
+x_m4_hourly,10,t948-1007,k-means seed 3,0.0866868535
+x_m4_hourly,10,t948-1007,k-means seed 4,0.0876423927
+x_m4_hourly,10,t948-1007,k-means seed 5,0.0937603105
+x_m4_hourly,10,t948-1007,k-means seed 6,0.0877238322
+x_m4_hourly,10,t948-1007,k-means seed 7,0.0791736886
+x_m4_hourly,10,t948-1007,k-means seed 8,0.086243272
+x_m4_hourly,10,t948-1007,k-means seed 9,0.0853885761
+x_m4_hourly,10,t948-1007,Gaussian mixture,0.0781038641
+x_m4_hourly,10,t948-1007,random windows,0.0821480839
+x_monash_kdd_cup_2018,10,t3700-3759,k-means seed 0,3.0251277
+x_monash_kdd_cup_2018,10,t3700-3759,k-means seed 1,3.00227176
+x_monash_kdd_cup_2018,10,t3700-3759,k-means seed 2,3.02040512
+x_monash_kdd_cup_2018,10,t3700-3759,k-means seed 3,3.01448405
+x_monash_kdd_cup_2018,10,t3700-3759,k-means seed 4,3.00963883
+x_monash_kdd_cup_2018,10,t3700-3759,k-means seed 5,3.01361279
+x_monash_kdd_cup_2018,10,t3700-3759,k-means seed 6,3.01921925
+x_monash_kdd_cup_2018,10,t3700-3759,k-means seed 7,2.98916674
+x_monash_kdd_cup_2018,10,t3700-3759,k-means seed 8,3.01399717
+x_monash_kdd_cup_2018,10,t3700-3759,k-means seed 9,2.9982845
+x_monash_kdd_cup_2018,10,t3700-3759,Gaussian mixture,3.00051722
+x_monash_kdd_cup_2018,10,t3700-3759,random windows,3.00793598
+MackeyGlass,5,t1022-1081,k-means seed 0,0.000775653655
+MackeyGlass,5,t1022-1081,k-means seed 1,0.000704090265
+MackeyGlass,5,t1022-1081,k-means seed 2,0.000780234695
+MackeyGlass,5,t1022-1081,k-means seed 3,0.000775578982
+MackeyGlass,5,t1022-1081,k-means seed 4,0.000789963783
+MackeyGlass,5,t1022-1081,k-means seed 5,0.000762888911
+MackeyGlass,5,t1022-1081,k-means seed 6,0.000730417977
+MackeyGlass,5,t1022-1081,k-means seed 7,0.00081764797
+MackeyGlass,5,t1022-1081,k-means seed 8,0.000717085865
+MackeyGlass,5,t1022-1081,k-means seed 9,0.000766533636
+MackeyGlass,5,t1022-1081,Gaussian mixture,0.000680614607
+MackeyGlass,5,t1022-1081,random windows,0.000815561243
+x_mackey_glass30,10,t3820-3879,k-means seed 0,0.000804335015
+x_mackey_glass30,10,t3820-3879,k-means seed 1,0.000809115952
+x_mackey_glass30,10,t3820-3879,k-means seed 2,0.00078206436
+x_mackey_glass30,10,t3820-3879,k-means seed 3,0.000773120881
+x_mackey_glass30,10,t3820-3879,k-means seed 4,0.000791664039
+x_mackey_glass30,10,t3820-3879,k-means seed 5,0.000790890266
+x_mackey_glass30,10,t3820-3879,k-means seed 6,0.00080535852
+x_mackey_glass30,10,t3820-3879,k-means seed 7,0.000808877717
+x_mackey_glass30,10,t3820-3879,k-means seed 8,0.000793706088
+x_mackey_glass30,10,t3820-3879,k-means seed 9,0.000791101554
+x_mackey_glass30,10,t3820-3879,Gaussian mixture,0.000803879952
+x_mackey_glass30,10,t3820-3879,random windows,0.000814066529
+elnino_monthly,5,t603-645,k-means seed 0,0.569722041
+elnino_monthly,5,t603-645,k-means seed 1,0.53623511
+elnino_monthly,5,t603-645,k-means seed 2,0.551066491
+elnino_monthly,5,t603-645,k-means seed 3,0.521072136
+elnino_monthly,5,t603-645,k-means seed 4,0.528165838
+elnino_monthly,5,t603-645,k-means seed 5,0.541395539
+elnino_monthly,5,t603-645,k-means seed 6,0.54325668
+elnino_monthly,5,t603-645,k-means seed 7,0.532793428
+elnino_monthly,5,t603-645,k-means seed 8,0.527779492
+elnino_monthly,5,t603-645,k-means seed 9,0.555379604
+elnino_monthly,5,t603-645,Gaussian mixture,0.526704751
+elnino_monthly,5,t603-645,random windows,0.55225426
+elnino_monthly,5,t560-602,k-means seed 0,0.622705467
+elnino_monthly,5,t560-602,k-means seed 1,0.670214328
+elnino_monthly,5,t560-602,k-means seed 2,0.694709752
+elnino_monthly,5,t560-602,k-means seed 3,0.696805231
+elnino_monthly,5,t560-602,k-means seed 4,0.69226873
+elnino_monthly,5,t560-602,k-means seed 5,0.661781894
+elnino_monthly,5,t560-602,k-means seed 6,0.692582393
+elnino_monthly,5,t560-602,k-means seed 7,0.719049056
+elnino_monthly,5,t560-602,k-means seed 8,0.673022244
+elnino_monthly,5,t560-602,k-means seed 9,0.658297736
+elnino_monthly,5,t560-602,Gaussian mixture,0.676323502
+elnino_monthly,5,t560-602,random windows,0.601088141
+elnino_monthly,5,t689-731,k-means seed 0,0.434507837
+elnino_monthly,5,t689-731,k-means seed 1,0.471227387
+elnino_monthly,5,t689-731,k-means seed 2,0.475827193
+elnino_monthly,5,t689-731,k-means seed 3,0.473110652
+elnino_monthly,5,t689-731,k-means seed 4,0.489162197
+elnino_monthly,5,t689-731,k-means seed 5,0.501313906
+elnino_monthly,5,t689-731,k-means seed 6,0.463799589
+elnino_monthly,5,t689-731,k-means seed 7,0.485270173
+elnino_monthly,5,t689-731,k-means seed 8,0.480891895
+elnino_monthly,5,t689-731,k-means seed 9,0.461057934
+elnino_monthly,5,t689-731,Gaussian mixture,0.476400897
+elnino_monthly,5,t689-731,random windows,0.48217493
+elnino_monthly,5,t646-688,k-means seed 0,0.460803517
+elnino_monthly,5,t646-688,k-means seed 1,0.483901347
+elnino_monthly,5,t646-688,k-means seed 2,0.501232087
+elnino_monthly,5,t646-688,k-means seed 3,0.521254583
+elnino_monthly,5,t646-688,k-means seed 4,0.475683346
+elnino_monthly,5,t646-688,k-means seed 5,0.502121241
+elnino_monthly,5,t646-688,k-means seed 6,0.488550996
+elnino_monthly,5,t646-688,k-means seed 7,0.482023831
+elnino_monthly,5,t646-688,k-means seed 8,0.54114108
+elnino_monthly,5,t646-688,k-means seed 9,0.49574246
+elnino_monthly,5,t646-688,Gaussian mixture,0.490676304
+elnino_monthly,5,t646-688,random windows,0.503588062
+etth2,5,t3760-3819,k-means seed 0,0.667468757
+etth2,5,t3760-3819,k-means seed 1,0.678905388
+etth2,5,t3760-3819,k-means seed 2,0.705196304
+etth2,5,t3760-3819,k-means seed 3,0.685286442
+etth2,5,t3760-3819,k-means seed 4,0.692989704
+etth2,5,t3760-3819,k-means seed 5,0.70761342
+etth2,5,t3760-3819,k-means seed 6,0.702655097
+etth2,5,t3760-3819,k-means seed 7,0.679847089
+etth2,5,t3760-3819,k-means seed 8,0.704041651
+etth2,5,t3760-3819,k-means seed 9,0.666163074
+etth2,5,t3760-3819,Gaussian mixture,0.697395917
+etth2,5,t3760-3819,random windows,0.724460922
+etth2,5,t3820-3879,k-means seed 0,0.947373126
+etth2,5,t3820-3879,k-means seed 1,0.946923131
+etth2,5,t3820-3879,k-means seed 2,0.946285171
+etth2,5,t3820-3879,k-means seed 3,0.947155048
+etth2,5,t3820-3879,k-means seed 4,0.933768312
+etth2,5,t3820-3879,k-means seed 5,0.95179965
+etth2,5,t3820-3879,k-means seed 6,0.961399938
+etth2,5,t3820-3879,k-means seed 7,0.930831699
+etth2,5,t3820-3879,k-means seed 8,0.940511608
+etth2,5,t3820-3879,k-means seed 9,0.935448648
+etth2,5,t3820-3879,Gaussian mixture,0.954046651
+etth2,5,t3820-3879,random windows,0.917083618
+heldout_ercot,5,t3700-3759,k-means seed 0,196.436158
+heldout_ercot,5,t3700-3759,k-means seed 1,198.994007
+heldout_ercot,5,t3700-3759,k-means seed 2,198.194261
+heldout_ercot,5,t3700-3759,k-means seed 3,202.272982
+heldout_ercot,5,t3700-3759,k-means seed 4,206.404102
+heldout_ercot,5,t3700-3759,k-means seed 5,195.82286
+heldout_ercot,5,t3700-3759,k-means seed 6,202.581831
+heldout_ercot,5,t3700-3759,k-means seed 7,204.676607
+heldout_ercot,5,t3700-3759,k-means seed 8,204.732452
+heldout_ercot,5,t3700-3759,k-means seed 9,195.122441
+heldout_ercot,5,t3700-3759,Gaussian mixture,204.707934
+heldout_ercot,5,t3700-3759,random windows,197.169056
+x_monash_pedestrian_counts,10,t3940-3999,k-means seed 0,65.6152338
+x_monash_pedestrian_counts,10,t3940-3999,k-means seed 1,70.1768145
+x_monash_pedestrian_counts,10,t3940-3999,k-means seed 2,61.4267518
+x_monash_pedestrian_counts,10,t3940-3999,k-means seed 3,67.2563553
+x_monash_pedestrian_counts,10,t3940-3999,k-means seed 4,69.1837592
+x_monash_pedestrian_counts,10,t3940-3999,k-means seed 5,66.0955219
+x_monash_pedestrian_counts,10,t3940-3999,k-means seed 6,69.3424317
+x_monash_pedestrian_counts,10,t3940-3999,k-means seed 7,73.5655352
+x_monash_pedestrian_counts,10,t3940-3999,k-means seed 8,78.7990009
+x_monash_pedestrian_counts,10,t3940-3999,k-means seed 9,64.6696052
+x_monash_pedestrian_counts,10,t3940-3999,Gaussian mixture,65.7229069
+x_monash_pedestrian_counts,10,t3940-3999,random windows,78.0198457
+heldout_ercot,5,t3760-3819,k-means seed 0,240.816973
+heldout_ercot,5,t3760-3819,k-means seed 1,238.081016
+heldout_ercot,5,t3760-3819,k-means seed 2,240.576004
+heldout_ercot,5,t3760-3819,k-means seed 3,238.859414
+heldout_ercot,5,t3760-3819,k-means seed 4,240.918384
+heldout_ercot,5,t3760-3819,k-means seed 5,246.036985
+heldout_ercot,5,t3760-3819,k-means seed 6,240.985528
+heldout_ercot,5,t3760-3819,k-means seed 7,247.410054
+heldout_ercot,5,t3760-3819,k-means seed 8,237.85091
+heldout_ercot,5,t3760-3819,k-means seed 9,240.81046
+heldout_ercot,5,t3760-3819,Gaussian mixture,242.108149
+heldout_ercot,5,t3760-3819,random windows,242.333723
+heldout_ercot,5,t3820-3879,k-means seed 0,207.325105
+heldout_ercot,5,t3820-3879,k-means seed 1,209.838983
+heldout_ercot,5,t3820-3879,k-means seed 2,213.140517
+heldout_ercot,5,t3820-3879,k-means seed 3,206.80358
+heldout_ercot,5,t3820-3879,k-means seed 4,206.574895
+heldout_ercot,5,t3820-3879,k-means seed 5,211.130545
+heldout_ercot,5,t3820-3879,k-means seed 6,208.323497
+heldout_ercot,5,t3820-3879,k-means seed 7,210.889162
+heldout_ercot,5,t3820-3879,k-means seed 8,205.857124
+heldout_ercot,5,t3820-3879,k-means seed 9,209.934422
+heldout_ercot,5,t3820-3879,Gaussian mixture,211.287434
+heldout_ercot,5,t3820-3879,random windows,210.157453
+heldout_ercot,5,t3880-3939,k-means seed 0,172.683468
+heldout_ercot,5,t3880-3939,k-means seed 1,169.450509
+heldout_ercot,5,t3880-3939,k-means seed 2,169.202159
+heldout_ercot,5,t3880-3939,k-means seed 3,170.722296
+heldout_ercot,5,t3880-3939,k-means seed 4,170.368561
+heldout_ercot,5,t3880-3939,k-means seed 5,171.027534
+heldout_ercot,5,t3880-3939,k-means seed 6,172.06387
+heldout_ercot,5,t3880-3939,k-means seed 7,166.47824
+heldout_ercot,5,t3880-3939,k-means seed 8,171.560679
+heldout_ercot,5,t3880-3939,k-means seed 9,170.853083
+heldout_ercot,5,t3880-3939,Gaussian mixture,171.152628
+heldout_ercot,5,t3880-3939,random windows,171.7415
+heldout_ercot,5,t3940-3999,k-means seed 0,196.217981
+heldout_ercot,5,t3940-3999,k-means seed 1,200.978342
+heldout_ercot,5,t3940-3999,k-means seed 2,192.639752
+heldout_ercot,5,t3940-3999,k-means seed 3,193.956252
+heldout_ercot,5,t3940-3999,k-means seed 4,204.602213
+heldout_ercot,5,t3940-3999,k-means seed 5,199.166334
+heldout_ercot,5,t3940-3999,k-means seed 6,196.329409
+heldout_ercot,5,t3940-3999,k-means seed 7,199.278152
+heldout_ercot,5,t3940-3999,k-means seed 8,199.414143
+heldout_ercot,5,t3940-3999,k-means seed 9,198.699682
+heldout_ercot,5,t3940-3999,Gaussian mixture,197.837286
+heldout_ercot,5,t3940-3999,random windows,190.833043
+heldout_lorenz96,5,t3760-3819,k-means seed 0,0.0953813977
+heldout_lorenz96,5,t3760-3819,k-means seed 1,0.0965753801
+heldout_lorenz96,5,t3760-3819,k-means seed 2,0.0955620747
+heldout_lorenz96,5,t3760-3819,k-means seed 3,0.0961242979
+heldout_lorenz96,5,t3760-3819,k-means seed 4,0.0971552064
+heldout_lorenz96,5,t3760-3819,k-means seed 5,0.0968021357
+heldout_lorenz96,5,t3760-3819,k-means seed 6,0.096816754
+heldout_lorenz96,5,t3760-3819,k-means seed 7,0.0973642451
+heldout_lorenz96,5,t3760-3819,k-means seed 8,0.0977358113
+heldout_lorenz96,5,t3760-3819,k-means seed 9,0.0980300184
+heldout_lorenz96,5,t3760-3819,Gaussian mixture,0.0958793675
+heldout_lorenz96,5,t3760-3819,random windows,0.0955197068
+heldout_lorenz96,5,t3880-3939,k-means seed 0,0.0697063993
+heldout_lorenz96,5,t3880-3939,k-means seed 1,0.0721110495
+heldout_lorenz96,5,t3880-3939,k-means seed 2,0.070676891
+heldout_lorenz96,5,t3880-3939,k-means seed 3,0.0721778382
+heldout_lorenz96,5,t3880-3939,k-means seed 4,0.0695137261
+heldout_lorenz96,5,t3880-3939,k-means seed 5,0.0722461581
+heldout_lorenz96,5,t3880-3939,k-means seed 6,0.0704360787
+heldout_lorenz96,5,t3880-3939,k-means seed 7,0.069401137
+heldout_lorenz96,5,t3880-3939,k-means seed 8,0.0713270737
+heldout_lorenz96,5,t3880-3939,k-means seed 9,0.0712779904
+heldout_lorenz96,5,t3880-3939,Gaussian mixture,0.0713108436
+heldout_lorenz96,5,t3880-3939,random windows,0.0705101182
+heldout_lorenz96,5,t3700-3759,k-means seed 0,0.0616160333
+heldout_lorenz96,5,t3700-3759,k-means seed 1,0.0606194242
+heldout_lorenz96,5,t3700-3759,k-means seed 2,0.0608396247
+heldout_lorenz96,5,t3700-3759,k-means seed 3,0.0626823906
+heldout_lorenz96,5,t3700-3759,k-means seed 4,0.061481771
+heldout_lorenz96,5,t3700-3759,k-means seed 5,0.0611419307
+heldout_lorenz96,5,t3700-3759,k-means seed 6,0.0594828586
+heldout_lorenz96,5,t3700-3759,k-means seed 7,0.0629445405
+heldout_lorenz96,5,t3700-3759,k-means seed 8,0.0590423323
+heldout_lorenz96,5,t3700-3759,k-means seed 9,0.0633358877
+heldout_lorenz96,5,t3700-3759,Gaussian mixture,0.0629022055
+heldout_lorenz96,5,t3700-3759,random windows,0.062180914
+lorenz,5,t2700-2759,k-means seed 0,0.00612600053
+lorenz,5,t2700-2759,k-means seed 1,0.00540757692
+lorenz,5,t2700-2759,k-means seed 2,0.00578392843
+lorenz,5,t2700-2759,k-means seed 3,0.00626773383
+lorenz,5,t2700-2759,k-means seed 4,0.00626702269
+lorenz,5,t2700-2759,k-means seed 5,0.00573382983
+lorenz,5,t2700-2759,k-means seed 6,0.00535719335
+lorenz,5,t2700-2759,k-means seed 7,0.00569692819
+lorenz,5,t2700-2759,k-means seed 8,0.00603998511
+lorenz,5,t2700-2759,k-means seed 9,0.00685073136
+lorenz,5,t2700-2759,Gaussian mixture,0.00581374873
+lorenz,5,t2700-2759,random windows,0.00524236593
+lorenz,5,t2880-2939,k-means seed 0,0.0054131467
+lorenz,5,t2880-2939,k-means seed 1,0.00562726376
+lorenz,5,t2880-2939,k-means seed 2,0.00591026916
+lorenz,5,t2880-2939,k-means seed 3,0.00586184426
+lorenz,5,t2880-2939,k-means seed 4,0.00534929171
+lorenz,5,t2880-2939,k-means seed 5,0.00509167394
+lorenz,5,t2880-2939,k-means seed 6,0.00554782672
+lorenz,5,t2880-2939,k-means seed 7,0.00566707679
+lorenz,5,t2880-2939,k-means seed 8,0.00514624863
+lorenz,5,t2880-2939,k-means seed 9,0.00658470108
+lorenz,5,t2880-2939,Gaussian mixture,0.00588723567
+lorenz,5,t2880-2939,random windows,0.00621173186
+lorenz,5,t2820-2879,k-means seed 0,0.00593909202
+lorenz,5,t2820-2879,k-means seed 1,0.00605381141
+lorenz,5,t2820-2879,k-means seed 2,0.00628563412
+lorenz,5,t2820-2879,k-means seed 3,0.00575664322
+lorenz,5,t2820-2879,k-means seed 4,0.00633319632
+lorenz,5,t2820-2879,k-means seed 5,0.00595176804
+lorenz,5,t2820-2879,k-means seed 6,0.00606542044
+lorenz,5,t2820-2879,k-means seed 7,0.00640811289
+lorenz,5,t2820-2879,k-means seed 8,0.00602311875
+lorenz,5,t2820-2879,k-means seed 9,0.0062755551
+lorenz,5,t2820-2879,Gaussian mixture,0.00620732
+lorenz,5,t2820-2879,random windows,0.00584591624
+lorenz_noisy,5,t2700-2759,k-means seed 0,0.13839022
+lorenz_noisy,5,t2700-2759,k-means seed 1,0.135776275
+lorenz_noisy,5,t2700-2759,k-means seed 2,0.135506708
+lorenz_noisy,5,t2700-2759,k-means seed 3,0.140220201
+lorenz_noisy,5,t2700-2759,k-means seed 4,0.140075271
+lorenz_noisy,5,t2700-2759,k-means seed 5,0.132646442
+lorenz_noisy,5,t2700-2759,k-means seed 6,0.133180028
+lorenz_noisy,5,t2700-2759,k-means seed 7,0.138931166
+lorenz_noisy,5,t2700-2759,k-means seed 8,0.138047332
+lorenz_noisy,5,t2700-2759,k-means seed 9,0.128370206
+lorenz_noisy,5,t2700-2759,Gaussian mixture,0.140668655
+lorenz_noisy,5,t2700-2759,random windows,0.134160581
+lorenz_noisy,5,t2760-2819,k-means seed 0,0.150978093
+lorenz_noisy,5,t2760-2819,k-means seed 1,0.152772856
+lorenz_noisy,5,t2760-2819,k-means seed 2,0.150488428
+lorenz_noisy,5,t2760-2819,k-means seed 3,0.15210328
+lorenz_noisy,5,t2760-2819,k-means seed 4,0.154502885
+lorenz_noisy,5,t2760-2819,k-means seed 5,0.149091659
+lorenz_noisy,5,t2760-2819,k-means seed 6,0.148332388
+lorenz_noisy,5,t2760-2819,k-means seed 7,0.150492486
+lorenz_noisy,5,t2760-2819,k-means seed 8,0.148882547
+lorenz_noisy,5,t2760-2819,k-means seed 9,0.152049221
+lorenz_noisy,5,t2760-2819,Gaussian mixture,0.150628349
+lorenz_noisy,5,t2760-2819,random windows,0.156123135
+lorenz_noisy,5,t2820-2879,k-means seed 0,0.143710042
+lorenz_noisy,5,t2820-2879,k-means seed 1,0.1422379
+lorenz_noisy,5,t2820-2879,k-means seed 2,0.141200803
+lorenz_noisy,5,t2820-2879,k-means seed 3,0.141151484
+lorenz_noisy,5,t2820-2879,k-means seed 4,0.146266636
+lorenz_noisy,5,t2820-2879,k-means seed 5,0.140496466
+lorenz_noisy,5,t2820-2879,k-means seed 6,0.140181448
+lorenz_noisy,5,t2820-2879,k-means seed 7,0.143294823
+lorenz_noisy,5,t2820-2879,k-means seed 8,0.140511578
+lorenz_noisy,5,t2820-2879,k-means seed 9,0.139396058
+lorenz_noisy,5,t2820-2879,Gaussian mixture,0.141957869
+lorenz_noisy,5,t2820-2879,random windows,0.141205906
+lorenz_noisy,5,t2880-2939,k-means seed 0,0.135500647
+lorenz_noisy,5,t2880-2939,k-means seed 1,0.137667007
+lorenz_noisy,5,t2880-2939,k-means seed 2,0.134188331
+lorenz_noisy,5,t2880-2939,k-means seed 3,0.141597913
+lorenz_noisy,5,t2880-2939,k-means seed 4,0.141558391
+lorenz_noisy,5,t2880-2939,k-means seed 5,0.134075332
+lorenz_noisy,5,t2880-2939,k-means seed 6,0.137701149
+lorenz_noisy,5,t2880-2939,k-means seed 7,0.13692278
+lorenz_noisy,5,t2880-2939,k-means seed 8,0.1384322
+lorenz_noisy,5,t2880-2939,k-means seed 9,0.136150609
+lorenz_noisy,5,t2880-2939,Gaussian mixture,0.134484975
+lorenz_noisy,5,t2880-2939,random windows,0.13805795
+lorenz_noisy,5,t2940-2999,k-means seed 0,0.170416498
+lorenz_noisy,5,t2940-2999,k-means seed 1,0.169248447
+lorenz_noisy,5,t2940-2999,k-means seed 2,0.169376909
+lorenz_noisy,5,t2940-2999,k-means seed 3,0.167171479
+lorenz_noisy,5,t2940-2999,k-means seed 4,0.163070213
+lorenz_noisy,5,t2940-2999,k-means seed 5,0.168750811
+lorenz_noisy,5,t2940-2999,k-means seed 6,0.167297563
+lorenz_noisy,5,t2940-2999,k-means seed 7,0.171502224
+lorenz_noisy,5,t2940-2999,k-means seed 8,0.167955859
+lorenz_noisy,5,t2940-2999,k-means seed 9,0.162085803
+lorenz_noisy,5,t2940-2999,Gaussian mixture,0.167398268
+lorenz_noisy,5,t2940-2999,random windows,0.170753302
+rossler,5,t2700-2759,k-means seed 0,0.00756165719
+rossler,5,t2700-2759,k-means seed 1,0.00714641506
+rossler,5,t2700-2759,k-means seed 2,0.00669846437
+rossler,5,t2700-2759,k-means seed 3,0.00690750723
+rossler,5,t2700-2759,k-means seed 4,0.00639035615
+rossler,5,t2700-2759,k-means seed 5,0.00683566928
+rossler,5,t2700-2759,k-means seed 6,0.00698766344
+rossler,5,t2700-2759,k-means seed 7,0.00705203854
+rossler,5,t2700-2759,k-means seed 8,0.00670161268
+rossler,5,t2700-2759,k-means seed 9,0.00695298562
+rossler,5,t2700-2759,Gaussian mixture,0.00712513782
+rossler,5,t2700-2759,random windows,0.00908117351
+rossler,5,t2820-2879,k-means seed 0,0.00421147758
+rossler,5,t2820-2879,k-means seed 1,0.00420469799
+rossler,5,t2820-2879,k-means seed 2,0.00418563248
+rossler,5,t2820-2879,k-means seed 3,0.00424346315
+rossler,5,t2820-2879,k-means seed 4,0.00420566533
+rossler,5,t2820-2879,k-means seed 5,0.00416005795
+rossler,5,t2820-2879,k-means seed 6,0.00419788984
+rossler,5,t2820-2879,k-means seed 7,0.00416470968
+rossler,5,t2820-2879,k-means seed 8,0.00424792171
+rossler,5,t2820-2879,k-means seed 9,0.00424379395
+rossler,5,t2820-2879,Gaussian mixture,0.00415797787
+rossler,5,t2820-2879,random windows,0.00429850681
+rossler,5,t2760-2819,k-means seed 0,0.00281886809
+rossler,5,t2760-2819,k-means seed 1,0.00335993828
+rossler,5,t2760-2819,k-means seed 2,0.00341972179
+rossler,5,t2760-2819,k-means seed 3,0.0031554189
+rossler,5,t2760-2819,k-means seed 4,0.00301751033
+rossler,5,t2760-2819,k-means seed 5,0.00334607643
+rossler,5,t2760-2819,k-means seed 6,0.00381247792
+rossler,5,t2760-2819,k-means seed 7,0.00304728052
+rossler,5,t2760-2819,k-means seed 8,0.00390712091
+rossler,5,t2760-2819,k-means seed 9,0.00339954781
+rossler,5,t2760-2819,Gaussian mixture,0.00346745977
+rossler,5,t2760-2819,random windows,0.00331481841
+rossler,5,t2940-2999,k-means seed 0,0.00318324788
+rossler,5,t2940-2999,k-means seed 1,0.00181026103
+rossler,5,t2940-2999,k-means seed 2,0.00312369719
+rossler,5,t2940-2999,k-means seed 3,0.00214317412
+rossler,5,t2940-2999,k-means seed 4,0.00278779884
+rossler,5,t2940-2999,k-means seed 5,0.00292904649
+rossler,5,t2940-2999,k-means seed 6,0.0030896364
+rossler,5,t2940-2999,k-means seed 7,0.00332963793
+rossler,5,t2940-2999,k-means seed 8,0.00296104164
+rossler,5,t2940-2999,k-means seed 9,0.00307883555
+rossler,5,t2940-2999,Gaussian mixture,0.00329320677
+rossler,5,t2940-2999,random windows,0.00302340399
+rossler,5,t2880-2939,k-means seed 0,0.00373028886
+rossler,5,t2880-2939,k-means seed 1,0.00343444854
+rossler,5,t2880-2939,k-means seed 2,0.00346351955
+rossler,5,t2880-2939,k-means seed 3,0.00330995615
+rossler,5,t2880-2939,k-means seed 4,0.00419670204
+rossler,5,t2880-2939,k-means seed 5,0.00432355441
+rossler,5,t2880-2939,k-means seed 6,0.00469519035
+rossler,5,t2880-2939,k-means seed 7,0.0045938819
+rossler,5,t2880-2939,k-means seed 8,0.00412400577
+rossler,5,t2880-2939,k-means seed 9,0.0053552015
+rossler,5,t2880-2939,Gaussian mixture,0.00401511719
+rossler,5,t2880-2939,random windows,0.00529154008
+x_chua,5,t3700-3759,k-means seed 0,0.00188539756
+x_chua,5,t3700-3759,k-means seed 1,0.00188827646
+x_chua,5,t3700-3759,k-means seed 2,0.00185127337
+x_chua,5,t3700-3759,k-means seed 3,0.00201727714
+x_chua,5,t3700-3759,k-means seed 4,0.00193236334
+x_chua,5,t3700-3759,k-means seed 5,0.0019127721
+x_chua,5,t3700-3759,k-means seed 6,0.00177312171
+x_chua,5,t3700-3759,k-means seed 7,0.00188919151
+x_chua,5,t3700-3759,k-means seed 8,0.00203882381
+x_chua,5,t3700-3759,k-means seed 9,0.00192550533
+x_chua,5,t3700-3759,Gaussian mixture,0.00204643074
+x_chua,5,t3700-3759,random windows,0.0020111237
+x_chua,5,t3760-3819,k-means seed 0,0.00163960179
+x_chua,5,t3760-3819,k-means seed 1,0.00165758818
+x_chua,5,t3760-3819,k-means seed 2,0.00160681088
+x_chua,5,t3760-3819,k-means seed 3,0.00148269645
+x_chua,5,t3760-3819,k-means seed 4,0.00151934884
+x_chua,5,t3760-3819,k-means seed 5,0.00179791486
+x_chua,5,t3760-3819,k-means seed 6,0.00146469619
+x_chua,5,t3760-3819,k-means seed 7,0.0016576656
+x_chua,5,t3760-3819,k-means seed 8,0.00132354485
+x_chua,5,t3760-3819,k-means seed 9,0.00157883895
+x_chua,5,t3760-3819,Gaussian mixture,0.0015397054
+x_chua,5,t3760-3819,random windows,0.00165775274
+x_chua,5,t3820-3879,k-means seed 0,0.00154683928
+x_chua,5,t3820-3879,k-means seed 1,0.00165174705
+x_chua,5,t3820-3879,k-means seed 2,0.00174732571
+x_chua,5,t3820-3879,k-means seed 3,0.00181114398
+x_chua,5,t3820-3879,k-means seed 4,0.00149050418
+x_chua,5,t3820-3879,k-means seed 5,0.00167041164
+x_chua,5,t3820-3879,k-means seed 6,0.00170384084
+x_chua,5,t3820-3879,k-means seed 7,0.00168618605
+x_chua,5,t3820-3879,k-means seed 8,0.00152344434
+x_chua,5,t3820-3879,k-means seed 9,0.00158883318
+x_chua,5,t3820-3879,Gaussian mixture,0.0016776348
+x_chua,5,t3820-3879,random windows,0.00169870095
+x_duffing,5,t3700-3759,k-means seed 0,0.00212398147
+x_duffing,5,t3700-3759,k-means seed 1,0.00212259176
+x_duffing,5,t3700-3759,k-means seed 2,0.00212819348
+x_duffing,5,t3700-3759,k-means seed 3,0.00211571883
+x_duffing,5,t3700-3759,k-means seed 4,0.00212215237
+x_duffing,5,t3700-3759,k-means seed 5,0.00212647672
+x_duffing,5,t3700-3759,k-means seed 6,0.00211917334
+x_duffing,5,t3700-3759,k-means seed 7,0.0021164467
+x_duffing,5,t3700-3759,k-means seed 8,0.00211817103
+x_duffing,5,t3700-3759,k-means seed 9,0.00212809659
+x_duffing,5,t3700-3759,Gaussian mixture,0.002118251
+x_duffing,5,t3700-3759,random windows,0.00210389784
+x_chua,5,t3880-3939,k-means seed 0,0.00196581005
+x_chua,5,t3880-3939,k-means seed 1,0.00196343951
+x_chua,5,t3880-3939,k-means seed 2,0.00190232353
+x_chua,5,t3880-3939,k-means seed 3,0.00192710736
+x_chua,5,t3880-3939,k-means seed 4,0.00204870116
+x_chua,5,t3880-3939,k-means seed 5,0.00195933918
+x_chua,5,t3880-3939,k-means seed 6,0.00192385324
+x_chua,5,t3880-3939,k-means seed 7,0.00195810589
+x_chua,5,t3880-3939,k-means seed 8,0.00198904893
+x_chua,5,t3880-3939,k-means seed 9,0.00187505668
+x_chua,5,t3880-3939,Gaussian mixture,0.00200132179
+x_chua,5,t3880-3939,random windows,0.00202599795
+x_henon,5,t3700-3759,k-means seed 0,0.00050864878
+x_henon,5,t3700-3759,k-means seed 1,0.000549330757
+x_henon,5,t3700-3759,k-means seed 2,0.000551091585
+x_henon,5,t3700-3759,k-means seed 3,0.000561931631
+x_henon,5,t3700-3759,k-means seed 4,0.000541100896
+x_henon,5,t3700-3759,k-means seed 5,0.000501079968
+x_henon,5,t3700-3759,k-means seed 6,0.000525112388
+x_henon,5,t3700-3759,k-means seed 7,0.000523437599
+x_henon,5,t3700-3759,k-means seed 8,0.000566771471
+x_henon,5,t3700-3759,k-means seed 9,0.000546752367
+x_henon,5,t3700-3759,Gaussian mixture,0.000520891393
+x_henon,5,t3700-3759,random windows,0.000621477626
+x_duffing,5,t3760-3819,k-means seed 0,0.00181707099
+x_duffing,5,t3760-3819,k-means seed 1,0.0018344869
+x_duffing,5,t3760-3819,k-means seed 2,0.00183833826
+x_duffing,5,t3760-3819,k-means seed 3,0.00184541055
+x_duffing,5,t3760-3819,k-means seed 4,0.00183569253
+x_duffing,5,t3760-3819,k-means seed 5,0.00181998117
+x_duffing,5,t3760-3819,k-means seed 6,0.00186239152
+x_duffing,5,t3760-3819,k-means seed 7,0.00184447973
+x_duffing,5,t3760-3819,k-means seed 8,0.00182287304
+x_duffing,5,t3760-3819,k-means seed 9,0.00181674773
+x_duffing,5,t3760-3819,Gaussian mixture,0.00183572306
+x_duffing,5,t3760-3819,random windows,0.00191084103
+x_henon,5,t3820-3879,k-means seed 0,0.000607484046
+x_henon,5,t3820-3879,k-means seed 1,0.000580173945
+x_henon,5,t3820-3879,k-means seed 2,0.000550121851
+x_henon,5,t3820-3879,k-means seed 3,0.00054960202
+x_henon,5,t3820-3879,k-means seed 4,0.000587294461
+x_henon,5,t3820-3879,k-means seed 5,0.000568168793
+x_henon,5,t3820-3879,k-means seed 6,0.000586899826
+x_henon,5,t3820-3879,k-means seed 7,0.00057912806
+x_henon,5,t3820-3879,k-means seed 8,0.000550915506
+x_henon,5,t3820-3879,k-means seed 9,0.000508088727
+x_henon,5,t3820-3879,Gaussian mixture,0.000544370409
+x_henon,5,t3820-3879,random windows,0.000550866192
+x_henon,5,t3880-3939,k-means seed 0,0.00056699586
+x_henon,5,t3880-3939,k-means seed 1,0.00058755589
+x_henon,5,t3880-3939,k-means seed 2,0.000592645715
+x_henon,5,t3880-3939,k-means seed 3,0.000579293563
+x_henon,5,t3880-3939,k-means seed 4,0.000596091542
+x_henon,5,t3880-3939,k-means seed 5,0.000571150612
+x_henon,5,t3880-3939,k-means seed 6,0.000544674642
+x_henon,5,t3880-3939,k-means seed 7,0.000575435941
+x_henon,5,t3880-3939,k-means seed 8,0.000568346411
+x_henon,5,t3880-3939,k-means seed 9,0.000597839752
+x_henon,5,t3880-3939,Gaussian mixture,0.00058958297
+x_henon,5,t3880-3939,random windows,0.000624127435
+x_henon,5,t3760-3819,k-means seed 0,0.000625944412
+x_henon,5,t3760-3819,k-means seed 1,0.000628771433
+x_henon,5,t3760-3819,k-means seed 2,0.000658340777
+x_henon,5,t3760-3819,k-means seed 3,0.000675281973
+x_henon,5,t3760-3819,k-means seed 4,0.000642745443
+x_henon,5,t3760-3819,k-means seed 5,0.000629485122
+x_henon,5,t3760-3819,k-means seed 6,0.000655095667
+x_henon,5,t3760-3819,k-means seed 7,0.000620851069
+x_henon,5,t3760-3819,k-means seed 8,0.000659616521
+x_henon,5,t3760-3819,k-means seed 9,0.000610795172
+x_henon,5,t3760-3819,Gaussian mixture,0.000617440487
+x_henon,5,t3760-3819,random windows,0.00056891875
+x_henon,5,t3940-3999,k-means seed 0,0.000701961845
+x_henon,5,t3940-3999,k-means seed 1,0.000611441387
+x_henon,5,t3940-3999,k-means seed 2,0.000680466344
+x_henon,5,t3940-3999,k-means seed 3,0.000636750148
+x_henon,5,t3940-3999,k-means seed 4,0.000612088071
+x_henon,5,t3940-3999,k-means seed 5,0.000689832671
+x_henon,5,t3940-3999,k-means seed 6,0.000682696007
+x_henon,5,t3940-3999,k-means seed 7,0.000675444434
+x_henon,5,t3940-3999,k-means seed 8,0.000690933206
+x_henon,5,t3940-3999,k-means seed 9,0.000664479748
+x_henon,5,t3940-3999,Gaussian mixture,0.000675486784
+x_henon,5,t3940-3999,random windows,0.000642517264
+x_ikeda,5,t3700-3759,k-means seed 0,0.165400928
+x_ikeda,5,t3700-3759,k-means seed 1,0.155761954
+x_ikeda,5,t3700-3759,k-means seed 2,0.164862769
+x_ikeda,5,t3700-3759,k-means seed 3,0.170089932
+x_ikeda,5,t3700-3759,k-means seed 4,0.162316966
+x_ikeda,5,t3700-3759,k-means seed 5,0.160238994
+x_ikeda,5,t3700-3759,k-means seed 6,0.164846424
+x_ikeda,5,t3700-3759,k-means seed 7,0.1651506
+x_ikeda,5,t3700-3759,k-means seed 8,0.152258078
+x_ikeda,5,t3700-3759,k-means seed 9,0.16842521
+x_ikeda,5,t3700-3759,Gaussian mixture,0.153585683
+x_ikeda,5,t3700-3759,random windows,0.156001521
+x_ikeda,5,t3760-3819,k-means seed 0,0.122918779
+x_ikeda,5,t3760-3819,k-means seed 1,0.123001015
+x_ikeda,5,t3760-3819,k-means seed 2,0.116925826
+x_ikeda,5,t3760-3819,k-means seed 3,0.113590495
+x_ikeda,5,t3760-3819,k-means seed 4,0.115641042
+x_ikeda,5,t3760-3819,k-means seed 5,0.123126522
+x_ikeda,5,t3760-3819,k-means seed 6,0.118821706
+x_ikeda,5,t3760-3819,k-means seed 7,0.127723481
+x_ikeda,5,t3760-3819,k-means seed 8,0.122968351
+x_ikeda,5,t3760-3819,k-means seed 9,0.132683594
+x_ikeda,5,t3760-3819,Gaussian mixture,0.12024182
+x_ikeda,5,t3760-3819,random windows,0.11464873
+x_m4_hourly,5,t708-767,k-means seed 0,0.12715179
+x_m4_hourly,5,t708-767,k-means seed 1,0.124186423
+x_m4_hourly,5,t708-767,k-means seed 2,0.122751175
+x_m4_hourly,5,t708-767,k-means seed 3,0.131550087
+x_m4_hourly,5,t708-767,k-means seed 4,0.124222986
+x_m4_hourly,5,t708-767,k-means seed 5,0.122291316
+x_m4_hourly,5,t708-767,k-means seed 6,0.130517056
+x_m4_hourly,5,t708-767,k-means seed 7,0.125213834
+x_m4_hourly,5,t708-767,k-means seed 8,0.128234239
+x_m4_hourly,5,t708-767,k-means seed 9,0.122854588
+x_m4_hourly,5,t708-767,Gaussian mixture,0.128929883
+x_m4_hourly,5,t708-767,random windows,0.157862896
+x_ikeda,5,t3820-3879,k-means seed 0,0.168861564
+x_ikeda,5,t3820-3879,k-means seed 1,0.155835179
+x_ikeda,5,t3820-3879,k-means seed 2,0.165784183
+x_ikeda,5,t3820-3879,k-means seed 3,0.169874079
+x_ikeda,5,t3820-3879,k-means seed 4,0.156772123
+x_ikeda,5,t3820-3879,k-means seed 5,0.163744492
+x_ikeda,5,t3820-3879,k-means seed 6,0.174322869
+x_ikeda,5,t3820-3879,k-means seed 7,0.162580698
+x_ikeda,5,t3820-3879,k-means seed 8,0.155524197
+x_ikeda,5,t3820-3879,k-means seed 9,0.182886049
+x_ikeda,5,t3820-3879,Gaussian mixture,0.169301995
+x_ikeda,5,t3820-3879,random windows,0.168603938
+x_m4_hourly,5,t768-827,k-means seed 0,0.114433196
+x_m4_hourly,5,t768-827,k-means seed 1,0.125732313
+x_m4_hourly,5,t768-827,k-means seed 2,0.137765541
+x_m4_hourly,5,t768-827,k-means seed 3,0.112919097
+x_m4_hourly,5,t768-827,k-means seed 4,0.122864514
+x_m4_hourly,5,t768-827,k-means seed 5,0.107322762
+x_m4_hourly,5,t768-827,k-means seed 6,0.12107701
+x_m4_hourly,5,t768-827,k-means seed 7,0.117274962
+x_m4_hourly,5,t768-827,k-means seed 8,0.112278311
+x_m4_hourly,5,t768-827,k-means seed 9,0.124310357
+x_m4_hourly,5,t768-827,Gaussian mixture,0.116274194
+x_m4_hourly,5,t768-827,random windows,0.133441911
+x_m4_hourly,5,t828-887,k-means seed 0,0.107103295
+x_m4_hourly,5,t828-887,k-means seed 1,0.122935723
+x_m4_hourly,5,t828-887,k-means seed 2,0.111492349
+x_m4_hourly,5,t828-887,k-means seed 3,0.111548548
+x_m4_hourly,5,t828-887,k-means seed 4,0.107246078
+x_m4_hourly,5,t828-887,k-means seed 5,0.113536169
+x_m4_hourly,5,t828-887,k-means seed 6,0.122816084
+x_m4_hourly,5,t828-887,k-means seed 7,0.112794077
+x_m4_hourly,5,t828-887,k-means seed 8,0.109361105
+x_m4_hourly,5,t828-887,k-means seed 9,0.120678886
+x_m4_hourly,5,t828-887,Gaussian mixture,0.111744141
+x_m4_hourly,5,t828-887,random windows,0.133595052
+x_ikeda,5,t3880-3939,k-means seed 0,0.140942534
+x_ikeda,5,t3880-3939,k-means seed 1,0.144354071
+x_ikeda,5,t3880-3939,k-means seed 2,0.146992175
+x_ikeda,5,t3880-3939,k-means seed 3,0.158116061
+x_ikeda,5,t3880-3939,k-means seed 4,0.14708303
+x_ikeda,5,t3880-3939,k-means seed 5,0.158907362
+x_ikeda,5,t3880-3939,k-means seed 6,0.147073458
+x_ikeda,5,t3880-3939,k-means seed 7,0.163207692
+x_ikeda,5,t3880-3939,k-means seed 8,0.133962892
+x_ikeda,5,t3880-3939,k-means seed 9,0.148788471
+x_ikeda,5,t3880-3939,Gaussian mixture,0.154524438
+x_ikeda,5,t3880-3939,random windows,0.140212569
+x_ikeda,5,t3940-3999,k-means seed 0,0.097431533
+x_ikeda,5,t3940-3999,k-means seed 1,0.101805797
+x_ikeda,5,t3940-3999,k-means seed 2,0.0958222076
+x_ikeda,5,t3940-3999,k-means seed 3,0.0990009939
+x_ikeda,5,t3940-3999,k-means seed 4,0.0972747205
+x_ikeda,5,t3940-3999,k-means seed 5,0.111429021
+x_ikeda,5,t3940-3999,k-means seed 6,0.0993900928
+x_ikeda,5,t3940-3999,k-means seed 7,0.097327289
+x_ikeda,5,t3940-3999,k-means seed 8,0.097743344
+x_ikeda,5,t3940-3999,k-means seed 9,0.0997301884
+x_ikeda,5,t3940-3999,Gaussian mixture,0.109210879
+x_ikeda,5,t3940-3999,random windows,0.103895723
+x_m4_hourly,5,t888-947,k-means seed 0,0.0993430165
+x_m4_hourly,5,t888-947,k-means seed 1,0.0924687486
+x_m4_hourly,5,t888-947,k-means seed 2,0.111107525
+x_m4_hourly,5,t888-947,k-means seed 3,0.110315335
+x_m4_hourly,5,t888-947,k-means seed 4,0.0937298836
+x_m4_hourly,5,t888-947,k-means seed 5,0.0982014655
+x_m4_hourly,5,t888-947,k-means seed 6,0.0914881506
+x_m4_hourly,5,t888-947,k-means seed 7,0.099410525
+x_m4_hourly,5,t888-947,k-means seed 8,0.106252674
+x_m4_hourly,5,t888-947,k-means seed 9,0.0959528337
+x_m4_hourly,5,t888-947,Gaussian mixture,0.1010001
+x_m4_hourly,5,t888-947,random windows,0.115898973
+x_m4_hourly,5,t948-1007,k-means seed 0,0.0986628668
+x_m4_hourly,5,t948-1007,k-means seed 1,0.0959826517
+x_m4_hourly,5,t948-1007,k-means seed 2,0.104069382
+x_m4_hourly,5,t948-1007,k-means seed 3,0.101414003
+x_m4_hourly,5,t948-1007,k-means seed 4,0.0993969795
+x_m4_hourly,5,t948-1007,k-means seed 5,0.0952745119
+x_m4_hourly,5,t948-1007,k-means seed 6,0.0984674209
+x_m4_hourly,5,t948-1007,k-means seed 7,0.100776262
+x_m4_hourly,5,t948-1007,k-means seed 8,0.0918866372
+x_m4_hourly,5,t948-1007,k-means seed 9,0.094383888
+x_m4_hourly,5,t948-1007,Gaussian mixture,0.0978885061
+x_m4_hourly,5,t948-1007,random windows,0.0983850773
+x_monash_kdd_cup_2018,5,t3820-3879,k-means seed 0,5.02994265
+x_monash_kdd_cup_2018,5,t3820-3879,k-means seed 1,5.0166686
+x_monash_kdd_cup_2018,5,t3820-3879,k-means seed 2,5.01835642
+x_monash_kdd_cup_2018,5,t3820-3879,k-means seed 3,5.01301572
+x_monash_kdd_cup_2018,5,t3820-3879,k-means seed 4,5.03008045
+x_monash_kdd_cup_2018,5,t3820-3879,k-means seed 5,5.03110762
+x_monash_kdd_cup_2018,5,t3820-3879,k-means seed 6,5.03031063
+x_monash_kdd_cup_2018,5,t3820-3879,k-means seed 7,5.01143266
+x_monash_kdd_cup_2018,5,t3820-3879,k-means seed 8,5.02143738
+x_monash_kdd_cup_2018,5,t3820-3879,k-means seed 9,5.03153927
+x_monash_kdd_cup_2018,5,t3820-3879,Gaussian mixture,5.02066762
+x_monash_kdd_cup_2018,5,t3820-3879,random windows,5.03015998
+x_monash_kdd_cup_2018,5,t3700-3759,k-means seed 0,3.06989157
+x_monash_kdd_cup_2018,5,t3700-3759,k-means seed 1,3.05963558
+x_monash_kdd_cup_2018,5,t3700-3759,k-means seed 2,3.05774995
+x_monash_kdd_cup_2018,5,t3700-3759,k-means seed 3,3.07903217
+x_monash_kdd_cup_2018,5,t3700-3759,k-means seed 4,3.0713259
+x_monash_kdd_cup_2018,5,t3700-3759,k-means seed 5,3.06467374
+x_monash_kdd_cup_2018,5,t3700-3759,k-means seed 6,3.07409584
+x_monash_kdd_cup_2018,5,t3700-3759,k-means seed 7,3.06364379
+x_monash_kdd_cup_2018,5,t3700-3759,k-means seed 8,3.07260932
+x_monash_kdd_cup_2018,5,t3700-3759,k-means seed 9,3.07532728
+x_monash_kdd_cup_2018,5,t3700-3759,Gaussian mixture,3.07840921
+x_monash_kdd_cup_2018,5,t3700-3759,random windows,3.08531771
+x_mackey_glass30,5,t3820-3879,k-means seed 0,0.000760799086
+x_mackey_glass30,5,t3820-3879,k-means seed 1,0.000779304322
+x_mackey_glass30,5,t3820-3879,k-means seed 2,0.000788211289
+x_mackey_glass30,5,t3820-3879,k-means seed 3,0.000771966634
+x_mackey_glass30,5,t3820-3879,k-means seed 4,0.000773258325
+x_mackey_glass30,5,t3820-3879,k-means seed 5,0.000765144005
+x_mackey_glass30,5,t3820-3879,k-means seed 6,0.000767182369
+x_mackey_glass30,5,t3820-3879,k-means seed 7,0.000775701589
+x_mackey_glass30,5,t3820-3879,k-means seed 8,0.000792028759
+x_mackey_glass30,5,t3820-3879,k-means seed 9,0.000758314073
+x_mackey_glass30,5,t3820-3879,Gaussian mixture,0.000774739051
+x_mackey_glass30,5,t3820-3879,random windows,0.000766628316
+x_monash_kdd_cup_2018,5,t3760-3819,k-means seed 0,2.66774635
+x_monash_kdd_cup_2018,5,t3760-3819,k-means seed 1,2.69258167
+x_monash_kdd_cup_2018,5,t3760-3819,k-means seed 2,2.69267516
+x_monash_kdd_cup_2018,5,t3760-3819,k-means seed 3,2.68412927
+x_monash_kdd_cup_2018,5,t3760-3819,k-means seed 4,2.67455163
+x_monash_kdd_cup_2018,5,t3760-3819,k-means seed 5,2.68913971
+x_monash_kdd_cup_2018,5,t3760-3819,k-means seed 6,2.6953583
+x_monash_kdd_cup_2018,5,t3760-3819,k-means seed 7,2.6980993
+x_monash_kdd_cup_2018,5,t3760-3819,k-means seed 8,2.69620835
+x_monash_kdd_cup_2018,5,t3760-3819,k-means seed 9,2.67524841
+x_monash_kdd_cup_2018,5,t3760-3819,Gaussian mixture,2.69207781
+x_monash_kdd_cup_2018,5,t3760-3819,random windows,2.70060817
+heldout_saugeen,5,t3940-3999,k-means seed 0,13.0430808
+heldout_saugeen,5,t3940-3999,k-means seed 1,12.9754062
+heldout_saugeen,5,t3940-3999,k-means seed 2,13.1183107
+heldout_saugeen,5,t3940-3999,k-means seed 3,13.0908929
+heldout_saugeen,5,t3940-3999,k-means seed 4,12.9769003
+heldout_saugeen,5,t3940-3999,k-means seed 5,13.045296
+heldout_saugeen,5,t3940-3999,k-means seed 6,13.1063676
+heldout_saugeen,5,t3940-3999,k-means seed 7,13.1192722
+heldout_saugeen,5,t3940-3999,k-means seed 8,13.1940598
+heldout_saugeen,5,t3940-3999,k-means seed 9,13.0597571
+heldout_saugeen,5,t3940-3999,Gaussian mixture,13.1178402
+EPL,5,t3500-3559,k-means seed 0,0.223700099
+EPL,5,t3500-3559,k-means seed 1,0.225420643
+EPL,5,t3500-3559,k-means seed 2,0.229855366
+EPL,5,t3500-3559,k-means seed 3,0.223833518
+EPL,5,t3500-3559,k-means seed 4,0.224271861
+EPL,5,t3500-3559,k-means seed 5,0.22284156
+EPL,5,t3500-3559,k-means seed 6,0.224489511
+EPL,5,t3500-3559,k-means seed 7,0.215457991
+EPL,5,t3500-3559,k-means seed 8,0.237651678
+EPL,5,t3500-3559,k-means seed 9,0.218016195
+EPL,5,t3500-3559,Gaussian mixture,0.224166668
+heldout_saugeen,10,t3940-3999,k-means seed 0,12.8619544
+heldout_saugeen,10,t3940-3999,k-means seed 1,12.8581165
+heldout_saugeen,10,t3940-3999,k-means seed 2,12.8587612
+heldout_saugeen,10,t3940-3999,k-means seed 3,12.8557151
+heldout_saugeen,10,t3940-3999,k-means seed 4,12.8577093
+heldout_saugeen,10,t3940-3999,k-means seed 5,12.8584398
+heldout_saugeen,10,t3940-3999,k-means seed 6,12.8587335
+heldout_saugeen,10,t3940-3999,k-means seed 7,12.860678
+heldout_saugeen,10,t3940-3999,k-means seed 8,12.8615731
+heldout_saugeen,10,t3940-3999,k-means seed 9,12.8594709
+heldout_saugeen,10,t3940-3999,Gaussian mixture,12.8628953
+EPL,10,t3620-3679,k-means seed 0,0.198284466
+EPL,10,t3620-3679,k-means seed 1,0.19209915
+EPL,10,t3620-3679,k-means seed 2,0.199722535
+EPL,10,t3620-3679,k-means seed 3,0.191966553
+EPL,10,t3620-3679,k-means seed 4,0.195818737
+EPL,10,t3620-3679,k-means seed 5,0.197079251
+EPL,10,t3620-3679,k-means seed 6,0.199517517
+EPL,10,t3620-3679,k-means seed 7,0.196451619
+EPL,10,t3620-3679,k-means seed 8,0.197638181
+EPL,10,t3620-3679,k-means seed 9,0.198491618
+EPL,10,t3620-3679,Gaussian mixture,0.192157299
